@@ -6,7 +6,7 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white)
 ![Material Design](https://img.shields.io/badge/Material%20Design-757575?style=for-the-badge&logo=material-design&logoColor=white)
 
-**Modern Android Bütçe Takip Uygulaması**
+**Modern Android Bütçe Takip Uygulaması **
 
 [Özellikler](#-özellikler) • [Kurulum](#-kurulum) • [Ekran Görüntüleri](#-ekran-görüntüleri) • [Lisans](#-lisans)
 
@@ -331,3 +331,4 @@ Sorularınız için:
 Made with ❤️ in Turkey 🇹🇷
 
 </div>
+ 
