@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="@drawable/card_elevated">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yeni İşlem"
+            style="@style/TextStyle.Title"
+            android:textSize="22sp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Category Picker Area -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="KATEGORİ SEÇİN"
+            style="@style/TextStyle.Caption"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_elevated"
+            android:backgroundTint="@color/background"
+            android:padding="4dp"
+            android:layout_marginBottom="24dp">
+            
+            <Spinner
+                android:id="@+id/spinner_category"
+                android:layout_width="match_parent"
+                android:layout_height="48dp" />
+        </FrameLayout>
+
+        <!-- Standard Amount Field -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layout_amount_tl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tutar (₺)"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            app:startIconDrawable="@drawable/ic_wallet"
+            android:layout_marginBottom="16dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_amount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Dynamic Currency/Gold Part -->
+        <LinearLayout
+            android:id="@+id/layout_currency_gold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tv_currency_gold_type_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BİRİM TİPİ"
+                style="@style/TextStyle.Caption"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_elevated"
+                android:backgroundTint="@color/background"
+                android:padding="4dp"
+                android:layout_marginBottom="16dp">
+                
+                <Spinner
+                    android:id="@+id/spinner_currency_gold_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp" />
+            </FrameLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/layout_amount_currency"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Varlık Miktarı (Örn: 5 Gram / 100 USD)"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_marginBottom="16dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_amount_currency"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/layout_current_rate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Güncel Birim Fiyatı (₺)"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_marginBottom="12dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_current_rate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:id="@+id/tv_calculated_tl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="= ₺0"
+                style="@style/TextStyle.Title"
+                android:textSize="20sp"
+                android:textColor="@color/primary"
+                android:gravity="end"
+                android:layout_marginBottom="16dp" />
+        </LinearLayout>
+
+        <!-- Description Field -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Açıklama / Not"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_marginBottom="24dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapSentences|textAutoCorrect" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\BTS2 - Claude\android\app\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\BTS2 - Claude\android\app\src\main\res"><file name="bg_action_card" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\bg_action_card.xml" qualifiers="" type="drawable"/><file name="bg_action_debt" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\bg_action_debt.xml" qualifiers="" type="drawable"/><file name="bg_action_expense" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\bg_action_expense.xml" qualifiers="" type="drawable"/><file name="bg_action_income" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\bg_action_income.xml" qualifiers="" type="drawable"/><file name="bg_category_circle" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\bg_category_circle.xml" qualifiers="" type="drawable"/><file name="card_elevated" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\card_elevated.xml" qualifiers="" type="drawable"/><file name="gradient_primary" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\gradient_primary.xml" qualifiers="" type="drawable"/><file name="ic_car" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_car.xml" qualifiers="" type="drawable"/><file name="ic_card" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_card.xml" qualifiers="" type="drawable"/><file name="ic_credit_card" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_credit_card.xml" qualifiers="" type="drawable"/><file name="ic_debt" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_debt.xml" qualifiers="" type="drawable"/><file name="ic_expense" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_expense.xml" qualifiers="" type="drawable"/><file name="ic_home" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_home.xml" qualifiers="" type="drawable"/><file name="ic_income" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_income.xml" qualifiers="" type="drawable"/><file name="ic_launcher_background" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_launcher_background.xml" qualifiers="" type="drawable"/><file name="ic_launcher_foreground" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_launcher_foreground.xml" qualifiers="" type="drawable"/><file name="ic_launcher_legacy" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_launcher_legacy.xml" qualifiers="" type="drawable"/><file name="ic_nav_add" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_nav_add.xml" qualifiers="" type="drawable"/><file name="ic_nav_bills" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_nav_bills.xml" qualifiers="" type="drawable"/><file name="ic_nav_budget" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_nav_budget.xml" qualifiers="" type="drawable"/><file name="ic_nav_category" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_nav_category.xml" qualifiers="" type="drawable"/><file name="ic_nav_currency" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_nav_currency.xml" qualifiers="" type="drawable"/><file name="ic_nav_gold" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_nav_gold.xml" qualifiers="" type="drawable"/><file name="ic_nav_home" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_nav_home.xml" qualifiers="" type="drawable"/><file name="ic_nav_paid" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_nav_paid.xml" qualifiers="" type="drawable"/><file name="ic_nav_recurring" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_nav_recurring.xml" qualifiers="" type="drawable"/><file name="ic_nav_report" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_nav_report.xml" qualifiers="" type="drawable"/><file name="ic_nav_search" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_nav_search.xml" qualifiers="" type="drawable"/><file name="ic_nav_settings" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_nav_settings.xml" qualifiers="" type="drawable"/><file name="ic_wallet" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_wallet.xml" qualifiers="" type="drawable"/><file name="progress_budget" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\progress_budget.xml" qualifiers="" type="drawable"/><file name="rounded_blue" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\rounded_blue.xml" qualifiers="" type="drawable"/><file name="rounded_card" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\rounded_card.xml" qualifiers="" type="drawable"/><file name="rounded_error" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\rounded_error.xml" qualifiers="" type="drawable"/><file name="rounded_green" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\rounded_green.xml" qualifiers="" type="drawable"/><file name="rounded_orange" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\rounded_orange.xml" qualifiers="" type="drawable"/><file name="rounded_primary" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\rounded_primary.xml" qualifiers="" type="drawable"/><file name="rounded_purple" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\rounded_purple.xml" qualifiers="" type="drawable"/><file name="rounded_success" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\rounded_success.xml" qualifiers="" type="drawable"/><file name="rounded_warning" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\rounded_warning.xml" qualifiers="" type="drawable"/><file name="spinner_background" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\spinner_background.xml" qualifiers="" type="drawable"/><file name="splash_background" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\splash_background.xml" qualifiers="" type="drawable"/><file name="tab_selector" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\tab_selector.xml" qualifiers="" type="drawable"/><file name="widget_background" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\widget_background.xml" qualifiers="" type="drawable"/><file name="activity_main" path="D:\BTS2 - Claude\android\app\src\main\res\layout\activity_main.xml" qualifiers="" type="layout"/><file name="activity_onboarding" path="D:\BTS2 - Claude\android\app\src\main\res\layout\activity_onboarding.xml" qualifiers="" type="layout"/><file name="activity_pin" path="D:\BTS2 - Claude\android\app\src\main\res\layout\activity_pin.xml" qualifiers="" type="layout"/><file name="dialog_add_budget" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_add_budget.xml" qualifiers="" type="layout"/><file name="dialog_add_credit_card" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_add_credit_card.xml" qualifiers="" type="layout"/><file name="dialog_add_debt" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_add_debt.xml" qualifiers="" type="layout"/><file name="dialog_add_income" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_add_income.xml" qualifiers="" type="layout"/><file name="dialog_add_transaction" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_add_transaction.xml" qualifiers="" type="layout"/><file name="dialog_amount_range" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_amount_range.xml" qualifiers="" type="layout"/><file name="dialog_bill" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_bill.xml" qualifiers="" type="layout"/><file name="dialog_category_details" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_category_details.xml" qualifiers="" type="layout"/><file name="dialog_currency_gold_payment" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_currency_gold_payment.xml" qualifiers="" type="layout"/><file name="dialog_date_range" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_date_range.xml" qualifiers="" type="layout"/><file name="dialog_detail_view" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_detail_view.xml" qualifiers="" type="layout"/><file name="dialog_edit_card" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_edit_card.xml" qualifiers="" type="layout"/><file name="dialog_income_expense_details" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_income_expense_details.xml" qualifiers="" type="layout"/><file name="dialog_installment_details" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_installment_details.xml" qualifiers="" type="layout"/><file name="dialog_payment" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_payment.xml" qualifiers="" type="layout"/><file name="dialog_postpone" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_postpone.xml" qualifiers="" type="layout"/><file name="dialog_reactivate" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_reactivate.xml" qualifiers="" type="layout"/><file name="dialog_recurring" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_recurring.xml" qualifiers="" type="layout"/><file name="dialog_theme_picker" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_theme_picker.xml" qualifiers="" type="layout"/><file name="fragment_add" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_add.xml" qualifiers="" type="layout"/><file name="fragment_bills" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_bills.xml" qualifiers="" type="layout"/><file name="fragment_budget" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_budget.xml" qualifiers="" type="layout"/><file name="fragment_category" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_category.xml" qualifiers="" type="layout"/><file name="fragment_currency" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_currency.xml" qualifiers="" type="layout"/><file name="fragment_gold" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_gold.xml" qualifiers="" type="layout"/><file name="fragment_home" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_home.xml" qualifiers="" type="layout"/><file name="fragment_onboarding_complete" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_onboarding_complete.xml" qualifiers="" type="layout"/><file name="fragment_onboarding_features" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_onboarding_features.xml" qualifiers="" type="layout"/><file name="fragment_onboarding_salary_day" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_onboarding_salary_day.xml" qualifiers="" type="layout"/><file name="fragment_onboarding_user_info" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_onboarding_user_info.xml" qualifiers="" type="layout"/><file name="fragment_paid" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_paid.xml" qualifiers="" type="layout"/><file name="fragment_recurring" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_recurring.xml" qualifiers="" type="layout"/><file name="fragment_reports" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_reports.xml" qualifiers="" type="layout"/><file name="fragment_search" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_search.xml" qualifiers="" type="layout"/><file name="fragment_settings" path="D:\BTS2 - Claude\android\app\src\main\res\layout\fragment_settings.xml" qualifiers="" type="layout"/><file name="item_bill" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_bill.xml" qualifiers="" type="layout"/><file name="item_budget" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_budget.xml" qualifiers="" type="layout"/><file name="item_category" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_category.xml" qualifiers="" type="layout"/><file name="item_category_transaction" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_category_transaction.xml" qualifiers="" type="layout"/><file name="item_credit_card" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_credit_card.xml" qualifiers="" type="layout"/><file name="item_credit_card_new" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_credit_card_new.xml" qualifiers="" type="layout"/><file name="item_currency" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_currency.xml" qualifiers="" type="layout"/><file name="item_debt" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_debt.xml" qualifiers="" type="layout"/><file name="item_debt_new" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_debt_new.xml" qualifiers="" type="layout"/><file name="item_gold" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_gold.xml" qualifiers="" type="layout"/><file name="item_income_expense" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_income_expense.xml" qualifiers="" type="layout"/><file name="item_installment" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_installment.xml" qualifiers="" type="layout"/><file name="item_paid" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_paid.xml" qualifiers="" type="layout"/><file name="item_recurring" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_recurring.xml" qualifiers="" type="layout"/><file name="item_report_entry" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_report_entry.xml" qualifiers="" type="layout"/><file name="nav_header" path="D:\BTS2 - Claude\android\app\src\main\res\layout\nav_header.xml" qualifiers="" type="layout"/><file name="widget_bts" path="D:\BTS2 - Claude\android\app\src\main\res\layout\widget_bts.xml" qualifiers="" type="layout"/><file name="bottom_nav_menu" path="D:\BTS2 - Claude\android\app\src\main\res\menu\bottom_nav_menu.xml" qualifiers="" type="menu"/><file name="nav_drawer_menu" path="D:\BTS2 - Claude\android\app\src\main\res\menu\nav_drawer_menu.xml" qualifiers="" type="menu"/><file name="ic_launcher" path="D:\BTS2 - Claude\android\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher_round" path="D:\BTS2 - Claude\android\app\src\main\res\mipmap-anydpi-v26\ic_launcher_round.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="mobile_navigation" path="D:\BTS2 - Claude\android\app\src\main\res\navigation\mobile_navigation.xml" qualifiers="" type="navigation"/><file path="D:\BTS2 - Claude\android\app\src\main\res\values\colors.xml" qualifiers=""><color name="primary">@color/md_theme_primary</color><color name="primary_dark">@color/md_theme_primary</color><color name="primary_light">@color/md_theme_primaryContainer</color><color name="primary_surface">@color/md_theme_primaryContainer</color><color name="secondary">@color/md_theme_secondary</color><color name="secondary_dark">@color/md_theme_secondaryContainer</color><color name="accent">@color/md_theme_tertiary</color><color name="accent_light">@color/md_theme_tertiaryContainer</color><color name="background">@color/md_theme_background</color><color name="surface">@color/md_theme_surface</color><color name="surface_variant">@color/md_theme_surfaceVariant</color><color name="text_primary">@color/md_theme_onSurface</color><color name="text_secondary">@color/md_theme_onSurfaceVariant</color><color name="text_hint">@color/md_theme_outline</color><color name="text_on_primary">@color/md_theme_onPrimary</color><color name="success">#10B981</color><color name="success_light">#D1FAE5</color><color name="success_dark">#059669</color><color name="error">#EF4444</color><color name="error_light">#FEE2E2</color><color name="error_dark">#DC2626</color><color name="warning">#F59E0B</color><color name="warning_light">#FEF3C7</color><color name="warning_dark">#D97706</color><color name="info">#3B82F6</color><color name="info_light">#DBEAFE</color><color name="income">#10B981</color><color name="income_background">#ECFDF5</color><color name="expense">#EF4444</color><color name="expense_background">#FEF2F2</color><color name="card_background">@color/md_theme_surfaceContainerHigh</color><color name="card_border">@color/md_theme_outlineVariant</color><color name="card_shadow">@color/md_theme_scrim</color><color name="gradient_start">@color/md_theme_primary</color><color name="gradient_end">@color/md_theme_tertiary</color><color name="action_income">#10B981</color><color name="action_income_bg">#ECFDF5</color><color name="action_expense">#EF4444</color><color name="action_expense_bg">#FEF2F2</color><color name="action_debt">#F59E0B</color><color name="action_debt_bg">#FFFBEB</color><color name="action_card">#3B82F6</color><color name="action_card_bg">#EFF6FF</color><color name="blue_card">#3B82F6</color><color name="orange_card">#F59E0B</color><color name="purple_card">#8B5CF6</color><color name="green_card">#10B981</color><color name="divider">@color/md_theme_outlineVariant</color><color name="ripple">@color/md_theme_primary</color></file><file path="D:\BTS2 - Claude\android\app\src\main\res\values\colors_md3.xml" qualifiers=""><color name="md_theme_primary">#2563EB</color><color name="md_theme_onPrimary">#FFFFFF</color><color name="md_theme_primaryContainer">#EFF6FF</color><color name="md_theme_onPrimaryContainer">#1E3A8A</color><color name="md_theme_secondary">#0EA5E9</color><color name="md_theme_onSecondary">#FFFFFF</color><color name="md_theme_secondaryContainer">#E0F2FE</color><color name="md_theme_onSecondaryContainer">#075985</color><color name="md_theme_tertiary">#8B5CF6</color><color name="md_theme_onTertiary">#FFFFFF</color><color name="md_theme_tertiaryContainer">#F3E8FF</color><color name="md_theme_onTertiaryContainer">#5B21B6</color><color name="md_theme_error">#BA1A1A</color><color name="md_theme_onError">#FFFFFF</color><color name="md_theme_errorContainer">#FFDAD6</color><color name="md_theme_onErrorContainer">#410002</color><color name="md_theme_surface">#FEFBFF</color><color name="md_theme_onSurface">#1C1B1F</color><color name="md_theme_surfaceVariant">#E7E0EC</color><color name="md_theme_onSurfaceVariant">#49454F</color><color name="md_theme_background">#FEFBFF</color><color name="md_theme_onBackground">#1C1B1F</color><color name="md_theme_outline">#79747E</color><color name="md_theme_outlineVariant">#CAC4D0</color><color name="md_theme_surfaceContainerLowest">#FFFFFF</color><color name="md_theme_surfaceContainerLow">#F7F2FA</color><color name="md_theme_surfaceContainer">#F3EDF7</color><color name="md_theme_surfaceContainerHigh">#ECE6F0</color><color name="md_theme_surfaceContainerHighest">#E6E0E9</color><color name="md_theme_inverseSurface">#313033</color><color name="md_theme_inverseOnSurface">#F4EFF4</color><color name="md_theme_inversePrimary">#93C5FD</color><color name="md_theme_scrim">#000000</color><color name="md_theme_success">#10B981</color><color name="md_theme_onSuccess">#FFFFFF</color><color name="md_theme_successContainer">#ECFDF5</color><color name="md_theme_onSuccessContainer">#064E3B</color><color name="md_theme_warning">#F59E0B</color><color name="md_theme_onWarning">#FFFFFF</color><color name="md_theme_warningContainer">#FFFBEB</color><color name="md_theme_onWarningContainer">#78350F</color><color name="md_theme_info">#3B82F6</color><color name="md_theme_onInfo">#FFFFFF</color><color name="md_theme_infoContainer">#DBEAFE</color><color name="md_theme_onInfoContainer">#1E3A8A</color></file><file path="D:\BTS2 - Claude\android\app\src\main\res\values\dimens.xml" qualifiers=""><dimen name="space_xxs">2dp</dimen><dimen name="space_xs">4dp</dimen><dimen name="space_sm">8dp</dimen><dimen name="space_md">12dp</dimen><dimen name="space_lg">16dp</dimen><dimen name="space_xl">20dp</dimen><dimen name="space_xxl">24dp</dimen><dimen name="space_xxxl">32dp</dimen><dimen name="space_xxxxl">48dp</dimen><dimen name="icon_size_sm">16dp</dimen><dimen name="icon_size_md">24dp</dimen><dimen name="icon_size_lg">32dp</dimen><dimen name="icon_size_xl">48dp</dimen><dimen name="icon_size_xxl">64dp</dimen><dimen name="touch_target_min">48dp</dimen><dimen name="touch_target_md">56dp</dimen><dimen name="touch_target_lg">64dp</dimen><dimen name="corner_radius_none">0dp</dimen><dimen name="corner_radius_xs">4dp</dimen><dimen name="corner_radius_sm">8dp</dimen><dimen name="corner_radius_md">12dp</dimen><dimen name="corner_radius_lg">16dp</dimen><dimen name="corner_radius_xl">20dp</dimen><dimen name="corner_radius_xxl">24dp</dimen><dimen name="corner_radius_full">999dp</dimen><dimen name="elevation_none">0dp</dimen><dimen name="elevation_sm">2dp</dimen><dimen name="elevation_md">4dp</dimen><dimen name="elevation_lg">8dp</dimen><dimen name="elevation_xl">12dp</dimen><dimen name="card_min_height">64dp</dimen><dimen name="card_max_height">200dp</dimen><dimen name="avatar_sm">32dp</dimen><dimen name="avatar_md">48dp</dimen><dimen name="avatar_lg">64dp</dimen><dimen name="avatar_xl">96dp</dimen><dimen name="divider_thickness">1dp</dimen><dimen name="bottom_nav_height">56dp</dimen><dimen name="fab_size_mini">40dp</dimen><dimen name="fab_size_normal">56dp</dimen><dimen name="fab_size_extended_height">48dp</dimen><dimen name="fab_margin">16dp</dimen><dimen name="app_bar_height">56dp</dimen><dimen name="app_bar_elevation">4dp</dimen><dimen name="list_item_height_single">56dp</dimen><dimen name="list_item_height_two_line">72dp</dimen><dimen name="list_item_height_three_line">88dp</dimen><dimen name="button_height">48dp</dimen><dimen name="button_min_width">88dp</dimen><dimen name="text_field_height">56dp</dimen></file><file path="D:\BTS2 - Claude\android\app\src\main\res\values\strings.xml" qualifiers=""><string name="app_name">Cüzdan - Gelir Gider Takip</string><string name="toplam_bakiye">Toplam Bakiye</string><string name="gelir">Gelir</string><string name="gider">Gider</string><string name="kalan">Kalan</string><string name="kredi_kartlari">Kredi Kartları</string><string name="diger_borclar">Diğer Borçlar</string><string name="bu_ay_odemeler">Bu Ay Ödemeler</string><string name="hizli_islemler">Hızlı İşlemler</string><string name="gelir_ekle">Gelir Ekle</string><string name="borc_ekle">Borç Ekle</string><string name="kredi_karti_ekle">Kredi Kartı Ekle</string><string name="raporlar">Raporlar</string><string name="ayarlar">Ayarlar</string><string name="aylik_gelir">Aylık Gelir</string><string name="tutar">Tutar (₺)</string><string name="aciklama">Açıklama</string><string name="kaydet">Kaydet</string><string name="iptal">İptal</string><string name="invalid_input">Lütfen geçerli bir gram miktarı girin.</string><string name="rate_not_ready">Fiyatlar hazır değil.</string><string name="loading_prices">Fiyatlar yükleniyor...</string><string name="error_fetching_prices">Fiyatlar alınamadı. Yenileyin.</string><string name="prices_updated">Fiyatlar güncellendi.</string><string name="gram24_price_format">24 Ayar Gram Altın: ₺%,.2f</string><string name="gram22_price_format">22 Ayar Bilezik: ₺%,.2f</string></file><file path="D:\BTS2 - Claude\android\app\src\main\res\values\styles.xml" qualifiers=""><style name="PINButton">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">@drawable/rounded_card</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style><style name="TextStyle">
+        <item name="android:textColor">@color/text_primary</item>
+    </style><style name="TextStyle.DisplayLarge">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style><style name="TextStyle.Title">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style><style name="TextStyle.Subtitle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style><style name="TextStyle.Body">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style><style name="TextStyle.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style><style name="TextStyle.Amount">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style><style name="TextStyle.Amount.Large">
+        <item name="android:textSize">36sp</item>
+    </style><style name="TextStyle.Amount.Income">
+        <item name="android:textColor">@color/income</item>
+    </style><style name="TextStyle.Amount.Expense">
+        <item name="android:textColor">@color/expense</item>
+    </style><style name="CardStyle">
+        <item name="android:background">@drawable/card_elevated</item>
+        <item name="android:padding">16dp</item>
+    </style><style name="CardStyle.Primary">
+        <item name="android:background">@drawable/gradient_primary</item>
+        <item name="android:padding">20dp</item>
+    </style><style name="QuickAction">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style><style name="QuickAction.Icon">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:padding">10dp</item>
+    </style><style name="QuickAction.Label">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style><style name="Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/divider</item>
+    </style></file><file path="D:\BTS2 - Claude\android\app\src\main\res\values\themes.xml" qualifiers=""><style name="AppTheme" parent="Theme.Material3.Light.NoActionBar">
+        
+
+        
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_onPrimaryContainer</item>
+
+        
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_onSecondaryContainer</item>
+
+        
+        <item name="colorTertiary">@color/md_theme_tertiary</item>
+        <item name="colorOnTertiary">@color/md_theme_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/md_theme_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/md_theme_onTertiaryContainer</item>
+
+        
+        <item name="colorError">@color/md_theme_error</item>
+        <item name="colorOnError">@color/md_theme_onError</item>
+        <item name="colorErrorContainer">@color/md_theme_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/md_theme_onErrorContainer</item>
+
+        
+        <item name="colorSurface">@color/md_theme_surface</item>
+        <item name="colorOnSurface">@color/md_theme_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_onSurfaceVariant</item>
+
+        
+        <item name="android:colorBackground">@color/md_theme_background</item>
+        <item name="colorOnBackground">@color/md_theme_onBackground</item>
+
+        
+        <item name="colorOutline">@color/md_theme_outline</item>
+        <item name="colorOutlineVariant">@color/md_theme_outlineVariant</item>
+
+        
+        <item name="colorSurfaceContainerLowest">@color/md_theme_surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/md_theme_surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/md_theme_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/md_theme_surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/md_theme_surfaceContainerHighest</item>
+
+        
+        <item name="colorPrimaryInverse">@color/md_theme_inversePrimary</item>
+        <item name="colorSurfaceInverse">@color/md_theme_inverseSurface</item>
+        <item name="colorOnSurfaceInverse">@color/md_theme_inverseOnSurface</item>
+
+        
+        <item name="android:statusBarColor">@color/md_theme_primary</item>
+        <item name="android:navigationBarColor">@color/md_theme_surface</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.App.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.App.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.App.LargeComponent</item>
+    </style><style name="SplashTheme" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@color/md_theme_primary</item>
+        <item name="android:navigationBarColor">@color/md_theme_primary</item>
+    </style><style name="DialogTheme" parent="Theme.Material3.Light.Dialog.Alert">
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorTertiary">@color/md_theme_tertiary</item>
+        <item name="android:windowBackground">@color/md_theme_surface</item>
+        <item name="dialogCornerRadius">@dimen/corner_radius_lg</item>
+    </style><style name="NumberPickerTheme">
+        <item name="colorControlNormal">@color/md_theme_primary</item>
+    </style><style name="ShapeAppearance.App.SmallComponent" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style><style name="ShapeAppearance.App.MediumComponent" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style><style name="ShapeAppearance.App.LargeComponent" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style></file><file path="D:\BTS2 - Claude\android\app\src\main\res\values\themes_colors.xml" qualifiers=""><style name="AppTheme.Blue" parent="AppTheme">
+        <item name="colorPrimary">#2563EB</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#EFF6FF</item>
+        <item name="colorOnPrimaryContainer">#1E3A8A</item>
+
+        <item name="colorSecondary">#0EA5E9</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#E0F2FE</item>
+        <item name="colorOnSecondaryContainer">#075985</item>
+
+        <item name="colorTertiary">#8B5CF6</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#F3E8FF</item>
+        <item name="colorOnTertiaryContainer">#5B21B6</item>
+    </style><style name="AppTheme.Green" parent="AppTheme">
+        <item name="colorPrimary">#10B981</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#ECFDF5</item>
+        <item name="colorOnPrimaryContainer">#064E3B</item>
+
+        <item name="colorSecondary">#14B8A6</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#CCFBF1</item>
+        <item name="colorOnSecondaryContainer">#134E4A</item>
+
+        <item name="colorTertiary">#22C55E</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#DCFCE7</item>
+        <item name="colorOnTertiaryContainer">#14532D</item>
+    </style><style name="AppTheme.Purple" parent="AppTheme">
+        <item name="colorPrimary">#8B5CF6</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#F3E8FF</item>
+        <item name="colorOnPrimaryContainer">#5B21B6</item>
+
+        <item name="colorSecondary">#A855F7</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FAE8FF</item>
+        <item name="colorOnSecondaryContainer">#6B21A8</item>
+
+        <item name="colorTertiary">#C026D3</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FCE7F3</item>
+        <item name="colorOnTertiaryContainer">#86198F</item>
+    </style><style name="AppTheme.Orange" parent="AppTheme">
+        <item name="colorPrimary">#F59E0B</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFFBEB</item>
+        <item name="colorOnPrimaryContainer">#92400E</item>
+
+        <item name="colorSecondary">#FB923C</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FFEDD5</item>
+        <item name="colorOnSecondaryContainer">#9A3412</item>
+
+        <item name="colorTertiary">#F97316</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FFEDD5</item>
+        <item name="colorOnTertiaryContainer">#7C2D12</item>
+    </style><style name="AppTheme.Red" parent="AppTheme">
+        <item name="colorPrimary">#EF4444</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FEE2E2</item>
+        <item name="colorOnPrimaryContainer">#7F1D1D</item>
+
+        <item name="colorSecondary">#F43F5E</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FFE4E6</item>
+        <item name="colorOnSecondaryContainer">#881337</item>
+
+        <item name="colorTertiary">#EC4899</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FCE7F3</item>
+        <item name="colorOnTertiaryContainer">#831843</item>
+    </style></file><file path="D:\BTS2 - Claude\android\app\src\main\res\values-night\colors_md3.xml" qualifiers="night-v8"><color name="md_theme_primary">#93C5FD</color><color name="md_theme_onPrimary">#1C1B1F</color><color name="md_theme_primaryContainer">#1E3A8A</color><color name="md_theme_onPrimaryContainer">#BFDBFE</color><color name="md_theme_secondary">#7DD3FC</color><color name="md_theme_onSecondary">#2C2C2E</color><color name="md_theme_secondaryContainer">#075985</color><color name="md_theme_onSecondaryContainer">#BAE6FD</color><color name="md_theme_tertiary">#C4B5FD</color><color name="md_theme_onTertiary">#2C2C2E</color><color name="md_theme_tertiaryContainer">#5B21B6</color><color name="md_theme_onTertiaryContainer">#E9D5FF</color><color name="md_theme_error">#FFB4AB</color><color name="md_theme_onError">#690005</color><color name="md_theme_errorContainer">#93000A</color><color name="md_theme_onErrorContainer">#FFDAD6</color><color name="md_theme_surface">#121212</color><color name="md_theme_onSurface">#E6E1E5</color><color name="md_theme_surfaceVariant">#49454F</color><color name="md_theme_onSurfaceVariant">#CAC4D0</color><color name="md_theme_background">#0A0A0A</color><color name="md_theme_onBackground">#E6E1E5</color><color name="md_theme_outline">#938F99</color><color name="md_theme_outlineVariant">#3A3A3A</color><color name="md_theme_surfaceContainerLowest">#0A0A0A</color><color name="md_theme_surfaceContainerLow">#121212</color><color name="md_theme_surfaceContainer">#1E1E1E</color><color name="md_theme_surfaceContainerHigh">#2A2A2A</color><color name="md_theme_surfaceContainerHighest">#353535</color><color name="md_theme_inverseSurface">#E6E1E5</color><color name="md_theme_inverseOnSurface">#1C1B1F</color><color name="md_theme_inversePrimary">#2563EB</color><color name="md_theme_scrim">#000000</color><color name="md_theme_success">#6EE7B7</color><color name="md_theme_onSuccess">#064E3B</color><color name="md_theme_successContainer">#065F46</color><color name="md_theme_onSuccessContainer">#D1FAE5</color><color name="md_theme_warning">#FCD34D</color><color name="md_theme_onWarning">#78350F</color><color name="md_theme_warningContainer">#92400E</color><color name="md_theme_onWarningContainer">#FEF3C7</color><color name="md_theme_info">#93C5FD</color><color name="md_theme_onInfo">#1E3A8A</color><color name="md_theme_infoContainer">#1E40AF</color><color name="md_theme_onInfoContainer">#DBEAFE</color></file><file path="D:\BTS2 - Claude\android\app\src\main\res\values-night\themes.xml" qualifiers="night-v8"><style name="AppTheme" parent="Theme.Material3.Dark.NoActionBar">
+        
+
+        
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_onPrimaryContainer</item>
+
+        
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_onSecondaryContainer</item>
+
+        
+        <item name="colorTertiary">@color/md_theme_tertiary</item>
+        <item name="colorOnTertiary">@color/md_theme_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/md_theme_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/md_theme_onTertiaryContainer</item>
+
+        
+        <item name="colorError">@color/md_theme_error</item>
+        <item name="colorOnError">@color/md_theme_onError</item>
+        <item name="colorErrorContainer">@color/md_theme_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/md_theme_onErrorContainer</item>
+
+        
+        <item name="colorSurface">@color/md_theme_surface</item>
+        <item name="colorOnSurface">@color/md_theme_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_onSurfaceVariant</item>
+
+        
+        <item name="android:colorBackground">@color/md_theme_background</item>
+        <item name="colorOnBackground">@color/md_theme_onBackground</item>
+
+        
+        <item name="colorOutline">@color/md_theme_outline</item>
+        <item name="colorOutlineVariant">@color/md_theme_outlineVariant</item>
+
+        
+        <item name="colorSurfaceContainerLowest">@color/md_theme_surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/md_theme_surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/md_theme_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/md_theme_surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/md_theme_surfaceContainerHighest</item>
+
+        
+        <item name="colorPrimaryInverse">@color/md_theme_inversePrimary</item>
+        <item name="colorSurfaceInverse">@color/md_theme_inverseSurface</item>
+        <item name="colorOnSurfaceInverse">@color/md_theme_inverseOnSurface</item>
+
+        
+        <item name="android:statusBarColor">@color/md_theme_surface</item>
+        <item name="android:navigationBarColor">@color/md_theme_surface</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.App.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.App.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.App.LargeComponent</item>
+    </style><style name="SplashTheme" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@color/md_theme_primary</item>
+        <item name="android:navigationBarColor">@color/md_theme_primary</item>
+    </style><style name="DialogTheme" parent="Theme.Material3.Dark.Dialog.Alert">
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorTertiary">@color/md_theme_tertiary</item>
+        <item name="android:windowBackground">@color/md_theme_surface</item>
+        <item name="dialogCornerRadius">@dimen/corner_radius_lg</item>
+    </style><style name="NumberPickerTheme">
+        <item name="colorControlNormal">@color/md_theme_primary</item>
+    </style></file><file path="D:\BTS2 - Claude\android\app\src\main\res\values-night\themes_colors.xml" qualifiers="night-v8"><style name="AppTheme.Blue" parent="AppTheme">
+        <item name="colorPrimary">#93C5FD</item>
+        <item name="colorOnPrimary">#1C1B1F</item>
+        <item name="colorPrimaryContainer">#1E3A8A</item>
+        <item name="colorOnPrimaryContainer">#BFDBFE</item>
+
+        <item name="colorSecondary">#7DD3FC</item>
+        <item name="colorOnSecondary">#2C2C2E</item>
+        <item name="colorSecondaryContainer">#075985</item>
+        <item name="colorOnSecondaryContainer">#BAE6FD</item>
+
+        <item name="colorTertiary">#C4B5FD</item>
+        <item name="colorOnTertiary">#2C2C2E</item>
+        <item name="colorTertiaryContainer">#5B21B6</item>
+        <item name="colorOnTertiaryContainer">#E9D5FF</item>
+    </style><style name="AppTheme.Green" parent="AppTheme">
+        <item name="colorPrimary">#6EE7B7</item>
+        <item name="colorOnPrimary">#1C1B1F</item>
+        <item name="colorPrimaryContainer">#065F46</item>
+        <item name="colorOnPrimaryContainer">#D1FAE5</item>
+
+        <item name="colorSecondary">#5EEAD4</item>
+        <item name="colorOnSecondary">#2C2C2E</item>
+        <item name="colorSecondaryContainer">#115E59</item>
+        <item name="colorOnSecondaryContainer">#CCFBF1</item>
+
+        <item name="colorTertiary">#86EFAC</item>
+        <item name="colorOnTertiary">#2C2C2E</item>
+        <item name="colorTertiaryContainer">#166534</item>
+        <item name="colorOnTertiaryContainer">#DCFCE7</item>
+    </style><style name="AppTheme.Purple" parent="AppTheme">
+        <item name="colorPrimary">#C4B5FD</item>
+        <item name="colorOnPrimary">#1C1B1F</item>
+        <item name="colorPrimaryContainer">#5B21B6</item>
+        <item name="colorOnPrimaryContainer">#E9D5FF</item>
+
+        <item name="colorSecondary">#D8B4FE</item>
+        <item name="colorOnSecondary">#2C2C2E</item>
+        <item name="colorSecondaryContainer">#6B21A8</item>
+        <item name="colorOnSecondaryContainer">#FAE8FF</item>
+
+        <item name="colorTertiary">#F0ABFC</item>
+        <item name="colorOnTertiary">#2C2C2E</item>
+        <item name="colorTertiaryContainer">#86198F</item>
+        <item name="colorOnTertiaryContainer">#FCE7F3</item>
+    </style><style name="AppTheme.Orange" parent="AppTheme">
+        <item name="colorPrimary">#FCD34D</item>
+        <item name="colorOnPrimary">#1C1B1F</item>
+        <item name="colorPrimaryContainer">#92400E</item>
+        <item name="colorOnPrimaryContainer">#FEF3C7</item>
+
+        <item name="colorSecondary">#FDBA74</item>
+        <item name="colorOnSecondary">#2C2C2E</item>
+        <item name="colorSecondaryContainer">#9A3412</item>
+        <item name="colorOnSecondaryContainer">#FFEDD5</item>
+
+        <item name="colorTertiary">#FB923C</item>
+        <item name="colorOnTertiary">#2C2C2E</item>
+        <item name="colorTertiaryContainer">#7C2D12</item>
+        <item name="colorOnTertiaryContainer">#FFEDD5</item>
+    </style><style name="AppTheme.Red" parent="AppTheme">
+        <item name="colorPrimary">#FCA5A5</item>
+        <item name="colorOnPrimary">#1C1B1F</item>
+        <item name="colorPrimaryContainer">#7F1D1D</item>
+        <item name="colorOnPrimaryContainer">#FEE2E2</item>
+
+        <item name="colorSecondary">#FDA4AF</item>
+        <item name="colorOnSecondary">#2C2C2E</item>
+        <item name="colorSecondaryContainer">#881337</item>
+        <item name="colorOnSecondaryContainer">#FFE4E6</item>
+
+        <item name="colorTertiary">#F9A8D4</item>
+        <item name="colorOnTertiary">#2C2C2E</item>
+        <item name="colorTertiaryContainer">#831843</item>
+        <item name="colorOnTertiaryContainer">#FCE7F3</item>
+    </style></file><file name="backup_rules" path="D:\BTS2 - Claude\android\app\src\main\res\xml\backup_rules.xml" qualifiers="" type="xml"/><file name="data_extraction_rules" path="D:\BTS2 - Claude\android\app\src\main\res\xml\data_extraction_rules.xml" qualifiers="" type="xml"/><file name="file_paths" path="D:\BTS2 - Claude\android\app\src\main\res\xml\file_paths.xml" qualifiers="" type="xml"/><file name="network_security_config" path="D:\BTS2 - Claude\android\app\src\main\res\xml\network_security_config.xml" qualifiers="" type="xml"/><file name="widget_info" path="D:\BTS2 - Claude\android\app\src\main\res\xml\widget_info.xml" qualifiers="" type="xml"/><file name="bg_input" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\bg_input.xml" qualifiers="" type="drawable"/><file name="progress_rounded" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\progress_rounded.xml" qualifiers="" type="drawable"/><file name="item_pending_debt" path="D:\BTS2 - Claude\android\app\src\main\res\layout\item_pending_debt.xml" qualifiers="" type="layout"/><file name="dialog_loading" path="D:\BTS2 - Claude\android\app\src\main\res\layout\dialog_loading.xml" qualifiers="" type="layout"/><file name="view_empty_state" path="D:\BTS2 - Claude\android\app\src\main\res\layout\view_empty_state.xml" qualifiers="" type="layout"/><file name="ic_notification" path="D:\BTS2 - Claude\android\app\src\main\res\drawable\ic_notification.xml" qualifiers="" type="drawable"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\BTS2 - Claude\android\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\BTS2 - Claude\android\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\BTS2 - Claude\android\app\build\generated\res\resValues\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\BTS2 - Claude\android\app\build\generated\res\resValues\debug"/></dataSet><mergedItems/></merger>

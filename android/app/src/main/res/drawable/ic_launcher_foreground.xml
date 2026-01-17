@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shadow Base -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.15"
+        android:pathData="M30,80 L78,80 C81,80 84,77 84,74 L84,42 C84,39 81,36 78,36 L30,36 C27,36 24,39 24,42 L24,74 C24,77 27,80 30,80 Z"/>
+    
+    <!-- Main Wallet Body (Dark Gray) -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M29,77 L77,77 C80,77 83,74 83,71 L83,39 C83,36 80,33 77,33 L29,33 C26,33 23,36 23,39 L23,71 C23,74 26,77 29,77 Z"/>
+    
+    <!-- Wallet Inner Shadow (Darker Top) -->
+    <path
+        android:fillColor="#263238"
+        android:fillAlpha="0.5"
+        android:pathData="M29,33 L77,33 C80,33 83,36 83,39 L83,45 L23,45 L23,39 C23,36 26,33 29,33 Z"/>
+    
+    <!-- Card Slot Opening (Light) -->
+    <path
+        android:fillColor="#546E7A"
+        android:pathData="M27,42 L79,42 L79,48 L27,48 Z"/>
+    
+    <!-- Money Bills (Back) -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M46,24 L72,24 L70,36 L44,36 Z"/>
+    
+    <!-- Money Bills (Front) -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M42,20 L68,20 L66,32 L40,32 Z"/>
+    
+    <!-- Dollar Symbol on Bill -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M53,24 L53,22 L55,22 L55,24 C56.66,24 58,25.34 58,27 L56,27 C56,26.45 55.55,26 55,26 L53,26 C52.45,26 52,26.45 52,27 C52,27.55 52.45,28 53,28 L55,28 C56.66,28 58,29.34 58,31 C58,32.66 56.66,34 55,34 L55,36 L53,36 L53,34 C51.34,34 50,32.66 50,31 L52,31 C52,31.55 52.45,32 53,32 L55,32 C55.55,32 56,31.55 56,31 C56,30.45 55.55,30 55,30 L53,30 C51.34,30 50,28.66 50,27 C50,25.34 51.34,24 53,24 Z"/>
+    
+    <!-- Credit Card (Blue) -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M31,49 L67,49 C68.66,49 70,50.34 70,52 L70,64 C70,65.66 68.66,67 67,67 L31,67 C29.34,67 28,65.66 28,64 L28,52 C28,50.34 29.34,49 31,49 Z"/>
+    
+    <!-- Card Highlight (Top Edge) -->
+    <path
+        android:fillColor="#42A5F5"
+        android:fillAlpha="0.6"
+        android:pathData="M31,49 L67,49 C68.66,49 70,50.34 70,52 L70,54 L28,54 L28,52 C28,50.34 29.34,49 31,49 Z"/>
+    
+    <!-- Card Chip (Gold) -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M34,53 L42,53 L42,59 L34,59 Z"/>
+    
+    <!-- Chip Details (Grid) -->
+    <path
+        android:strokeColor="#F57C00"
+        android:strokeWidth="0.5"
+        android:pathData="M36,53 L36,59 M38,53 L38,59 M40,53 L40,59 M34,55 L42,55 M34,57 L42,57"/>
+    
+    <!-- Card Number Line -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.8"
+        android:pathData="M46,57 L64,57 C64.55,57 65,57.45 65,58 C65,58.55 64.55,59 64,59 L46,59 C45.45,59 45,58.55 45,58 C45,57.45 45.45,57 46,57 Z"/>
+    
+    <!-- Card Magnetic Strip -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M28,60 L70,60 L70,63 L28,63 Z"/>
+    
+    <!-- Wallet Button Pocket (Right Side) -->
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M77,52 L83,52 L83,65 L77,65 Z"/>
+    
+    <!-- Button/Snap (Gold Circle) -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M80,56 C77.79,56 76,57.79 76,60 C76,62.21 77.79,64 80,64 C82.21,64 84,62.21 84,60 C84,57.79 82.21,56 80,56 Z"/>
+    
+    <!-- Button Inner Circle (Highlight) -->
+    <path
+        android:fillColor="#FFCA28"
+        android:fillAlpha="0.7"
+        android:pathData="M80,57 C78.34,57 77,58.34 77,60 C77,60.55 77.2,61.05 77.52,61.46 C78.05,60.55 78.98,60 80,60 C81.66,60 83,58.66 83,57 C81.89,57 80.89,57.38 80,58 Z"/>
+    
+    <!-- Wallet Stitching (Left) -->
+    <path
+        android:fillColor="#546E7A"
+        android:pathData="M27,38 C27,38.55 26.55,39 26,39 C25.45,39 25,38.55 25,38 C25,37.45 25.45,37 26,37 C26.55,37 27,37.45 27,38 Z M27,43 C27,43.55 26.55,44 26,44 C25.45,44 25,43.55 25,43 C25,42.45 25.45,42 26,42 C26.55,42 27,42.45 27,43 Z M27,48 C27,48.55 26.55,49 26,49 C25.45,49 25,48.55 25,48 C25,47.45 25.45,47 26,47 C26.55,47 27,47.45 27,48 Z M27,53 C27,53.55 26.55,54 26,54 C25.45,54 25,53.55 25,53 C25,52.45 25.45,52 26,52 C26.55,52 27,52.45 27,53 Z M27,58 C27,58.55 26.55,59 26,59 C25.45,59 25,58.55 25,58 C25,57.45 25.45,57 26,57 C26.55,57 27,57.45 27,58 Z M27,63 C27,63.55 26.55,64 26,64 C25.45,64 25,63.55 25,63 C25,62.45 25.45,62 26,62 C26.55,62 27,62.45 27,63 Z M27,68 C27,68.55 26.55,69 26,69 C25.45,69 25,68.55 25,68 C25,67.45 25.45,67 26,67 C26.55,67 27,67.45 27,68 Z M27,73 C27,73.55 26.55,74 26,74 C25.45,74 25,73.55 25,73 C25,72.45 25.45,72 26,72 C26.55,72 27,72.45 27,73 Z"/>
+    
+    <!-- Wallet Stitching (Right) -->
+    <path
+        android:fillColor="#546E7A"
+        android:pathData="M81,38 C81,38.55 80.55,39 80,39 C79.45,39 79,38.55 79,38 C79,37.45 79.45,37 80,37 C80.55,37 81,37.45 81,38 Z M81,43 C81,43.55 80.55,44 80,44 C79.45,44 79,43.55 79,43 C79,42.45 79.45,42 80,42 C80.55,42 81,42.45 81,43 Z M81,48 C81,48.55 80.55,49 80,49 C79.45,49 79,48.55 79,48 C79,47.45 79.45,47 80,47 C80.55,47 81,47.45 81,48 Z"/>
+</vector>

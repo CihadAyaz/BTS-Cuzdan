@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.bts.app.ui.home.HomeFragment"
+        android:label="Ana Sayfa" />
+
+    <fragment
+        android:id="@+id/navigation_add"
+        android:name="com.bts.app.ui.add.AddFragment"
+        android:label="Ekle" />
+
+    <fragment
+        android:id="@+id/navigation_category"
+        android:name="com.bts.app.ui.category.CategoryFragment"
+        android:label="Kategoriler" />
+
+    <fragment
+        android:id="@+id/navigation_currency"
+        android:name="com.bts.app.ui.currency.CurrencyFragment"
+        android:label="Döviz Kurları" />
+
+    <fragment
+        android:id="@+id/navigation_gold"
+        android:name="com.bts.app.ui.gold.GoldFragment"
+        android:label="Altın Fiyatları" />
+
+    <fragment
+        android:id="@+id/navigation_reports"
+        android:name="com.bts.app.ui.reports.ReportsFragment"
+        android:label="Raporlar" />
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.bts.app.ui.settings.SettingsFragment"
+        android:label="Ayarlar" />
+
+    <fragment
+        android:id="@+id/navigation_paid"
+        android:name="com.bts.app.ui.paid.PaidFragment"
+        android:label="Ödenenler" />
+
+    <fragment
+        android:id="@+id/navigation_recurring"
+        android:name="com.bts.app.ui.recurring.RecurringFragment"
+        android:label="Tekrarlayan İşlemler" />
+
+    <fragment
+        android:id="@+id/navigation_bills"
+        android:name="com.bts.app.ui.bills.BillsFragment"
+        android:label="Faturalar" />
+
+    <fragment
+        android:id="@+id/navigation_search"
+        android:name="com.bts.app.ui.search.SearchFragment"
+        android:label="Arama" />
+
+    <fragment
+        android:id="@+id/navigation_budget"
+        android:name="com.bts.app.ui.budget.BudgetFragment"
+        android:label="Bütçe" />
+</navigation>
+

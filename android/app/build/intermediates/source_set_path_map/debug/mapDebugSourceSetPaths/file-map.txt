@@ -1,0 +1,63 @@
+com.bts.app-navigation-ui-ktx-2.7.6-0 C:\Users\cihad\.gradle\caches\transforms-4\01aaaa47766dad26814ed0c97a71cbd5\transformed\navigation-ui-ktx-2.7.6\res
+com.bts.app-jetified-customview-poolingcontainer-1.0.0-1 C:\Users\cihad\.gradle\caches\transforms-4\072c208c2db2f661a8c25a615ac6a2e8\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.bts.app-jetified-security-crypto-1.1.0-alpha06-2 C:\Users\cihad\.gradle\caches\transforms-4\14c67df55097b327963f3e6f90307791\transformed\jetified-security-crypto-1.1.0-alpha06\res
+com.bts.app-sqlite-2.3.0-3 C:\Users\cihad\.gradle\caches\transforms-4\1543e6f7964d2e477786551ef1aa0b8f\transformed\sqlite-2.3.0\res
+com.bts.app-transition-1.4.1-4 C:\Users\cihad\.gradle\caches\transforms-4\176b0c7a156895b7d20c01c1185811d7\transformed\transition-1.4.1\res
+com.bts.app-sqlite-framework-2.3.0-5 C:\Users\cihad\.gradle\caches\transforms-4\1a81a0b297a53263b5cb272596ae3377\transformed\sqlite-framework-2.3.0\res
+com.bts.app-swiperefreshlayout-1.1.0-6 C:\Users\cihad\.gradle\caches\transforms-4\1fb3f5cf39388a4f1a5bcb3df6ccf222\transformed\swiperefreshlayout-1.1.0\res
+com.bts.app-jetified-lifecycle-viewmodel-ktx-2.7.0-7 C:\Users\cihad\.gradle\caches\transforms-4\20aec55e14b4e74825a3798bc0798897\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\res
+com.bts.app-jetified-fragment-ktx-1.6.2-8 C:\Users\cihad\.gradle\caches\transforms-4\22dfc45ad1cde023eb5c70f6387e6edc\transformed\jetified-fragment-ktx-1.6.2\res
+com.bts.app-jetified-viewpager2-1.1.0-beta02-9 C:\Users\cihad\.gradle\caches\transforms-4\2546f92b4ff57f2f0436e4d311a3cd6c\transformed\jetified-viewpager2-1.1.0-beta02\res
+com.bts.app-jetified-appcompat-resources-1.6.1-10 C:\Users\cihad\.gradle\caches\transforms-4\26fcc68cba2a73bfc1e42dc4930fc3aa\transformed\jetified-appcompat-resources-1.6.1\res
+com.bts.app-jetified-emoji2-views-helper-1.2.0-11 C:\Users\cihad\.gradle\caches\transforms-4\2be66f510ecfc5cd351f510efa9203a9\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.bts.app-navigation-runtime-2.7.6-12 C:\Users\cihad\.gradle\caches\transforms-4\30cd29138defb0cbaf504cdf98b1203c\transformed\navigation-runtime-2.7.6\res
+com.bts.app-constraintlayout-2.1.4-13 C:\Users\cihad\.gradle\caches\transforms-4\3b797c31885cc1270e867102bb03d887\transformed\constraintlayout-2.1.4\res
+com.bts.app-work-runtime-2.9.0-14 C:\Users\cihad\.gradle\caches\transforms-4\3cfe394d1ec2b8bb9a175a71f3f7f3c7\transformed\work-runtime-2.9.0\res
+com.bts.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-15 C:\Users\cihad\.gradle\caches\transforms-4\3e74df834fe57b307728a16f56711be9\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.bts.app-jetified-lifecycle-livedata-ktx-2.7.0-16 C:\Users\cihad\.gradle\caches\transforms-4\3ee8f6958e44a5e539ce9f0c5922243f\transformed\jetified-lifecycle-livedata-ktx-2.7.0\res
+com.bts.app-jetified-startup-runtime-1.1.1-17 C:\Users\cihad\.gradle\caches\transforms-4\47597765772cf84fdee288f0a71a49eb\transformed\jetified-startup-runtime-1.1.1\res
+com.bts.app-jetified-room-ktx-2.5.0-18 C:\Users\cihad\.gradle\caches\transforms-4\4d78397760aa2fc03e9f203b55df06c9\transformed\jetified-room-ktx-2.5.0\res
+com.bts.app-navigation-runtime-ktx-2.7.6-19 C:\Users\cihad\.gradle\caches\transforms-4\5223c1ebbdbcdf497de98d8314814cfc\transformed\navigation-runtime-ktx-2.7.6\res
+com.bts.app-cardview-1.0.0-20 C:\Users\cihad\.gradle\caches\transforms-4\53a99a5ddfb1571001bac98f83583ba9\transformed\cardview-1.0.0\res
+com.bts.app-jetified-annotation-experimental-1.3.0-21 C:\Users\cihad\.gradle\caches\transforms-4\54f96358a474158dd4707594f7fcdd97\transformed\jetified-annotation-experimental-1.3.0\res
+com.bts.app-preference-1.2.1-22 C:\Users\cihad\.gradle\caches\transforms-4\58a3c85fcc1dc1dabb8229339928192b\transformed\preference-1.2.1\res
+com.bts.app-jetified-lifecycle-service-2.7.0-23 C:\Users\cihad\.gradle\caches\transforms-4\5adf25ed1a5614fc9805d92026408f2b\transformed\jetified-lifecycle-service-2.7.0\res
+com.bts.app-navigation-common-ktx-2.7.6-24 C:\Users\cihad\.gradle\caches\transforms-4\5c4e85ce22c87459372a2c66dbbbc68a\transformed\navigation-common-ktx-2.7.6\res
+com.bts.app-jetified-preference-ktx-1.2.1-25 C:\Users\cihad\.gradle\caches\transforms-4\657420a4afbb45fef4cd17b6d69b9ef1\transformed\jetified-preference-ktx-1.2.1\res
+com.bts.app-drawerlayout-1.1.1-26 C:\Users\cihad\.gradle\caches\transforms-4\6615f42bfbc3e9986d1e64a0869a9531\transformed\drawerlayout-1.1.1\res
+com.bts.app-recyclerview-1.3.2-27 C:\Users\cihad\.gradle\caches\transforms-4\6ba457bf58e7a1b3dcc2a80d20f331d5\transformed\recyclerview-1.3.2\res
+com.bts.app-jetified-savedstate-ktx-1.2.1-28 C:\Users\cihad\.gradle\caches\transforms-4\6cb2c6470d4e4c73652050d38d5b467e\transformed\jetified-savedstate-ktx-1.2.1\res
+com.bts.app-lifecycle-runtime-2.7.0-29 C:\Users\cihad\.gradle\caches\transforms-4\72b99c9eab235beb74751d8b9e9ed3da\transformed\lifecycle-runtime-2.7.0\res
+com.bts.app-navigation-fragment-ktx-2.7.6-30 C:\Users\cihad\.gradle\caches\transforms-4\7d0f89f46d97e8536cecbbd87df8cca1\transformed\navigation-fragment-ktx-2.7.6\res
+com.bts.app-lifecycle-viewmodel-2.7.0-31 C:\Users\cihad\.gradle\caches\transforms-4\7d40b5a928f618c2f513c14154110817\transformed\lifecycle-viewmodel-2.7.0\res
+com.bts.app-jetified-lifecycle-runtime-ktx-2.7.0-32 C:\Users\cihad\.gradle\caches\transforms-4\80c881da969069d29dcec76337d48e79\transformed\jetified-lifecycle-runtime-ktx-2.7.0\res
+com.bts.app-work-runtime-ktx-2.9.0-33 C:\Users\cihad\.gradle\caches\transforms-4\8215c594c281c9f1b234b82542593c71\transformed\work-runtime-ktx-2.9.0\res
+com.bts.app-material-1.11.0-34 C:\Users\cihad\.gradle\caches\transforms-4\874a49c1a902ea0eb9d55f64ab1e9842\transformed\material-1.11.0\res
+com.bts.app-jetified-profileinstaller-1.3.0-35 C:\Users\cihad\.gradle\caches\transforms-4\8bb213d2806eaebc072755bce1e7fa64\transformed\jetified-profileinstaller-1.3.0\res
+com.bts.app-jetified-emoji2-1.2.0-36 C:\Users\cihad\.gradle\caches\transforms-4\8ecd2cf3e49154f061c8cdb95889b29e\transformed\jetified-emoji2-1.2.0\res
+com.bts.app-jetified-activity-ktx-1.8.0-37 C:\Users\cihad\.gradle\caches\transforms-4\92c9129b1703155b95eb8b2e223cab28\transformed\jetified-activity-ktx-1.8.0\res
+com.bts.app-coordinatorlayout-1.2.0-38 C:\Users\cihad\.gradle\caches\transforms-4\9941df418bad2eb84b1cc892c923e784\transformed\coordinatorlayout-1.2.0\res
+com.bts.app-slidingpanelayout-1.2.0-39 C:\Users\cihad\.gradle\caches\transforms-4\9b7bd0d60005acc794a3e1bb1a193a58\transformed\slidingpanelayout-1.2.0\res
+com.bts.app-jetified-core-ktx-1.12.0-40 C:\Users\cihad\.gradle\caches\transforms-4\9ead5f61f25b4606028a0f8f2f585e74\transformed\jetified-core-ktx-1.12.0\res
+com.bts.app-navigation-common-2.7.6-41 C:\Users\cihad\.gradle\caches\transforms-4\a21694cac8c16c446e3232afc97eb8cf\transformed\navigation-common-2.7.6\res
+com.bts.app-jetified-window-1.0.0-42 C:\Users\cihad\.gradle\caches\transforms-4\a3ef5165bb32e9ddb2562cbdd8302b29\transformed\jetified-window-1.0.0\res
+com.bts.app-fragment-1.6.2-43 C:\Users\cihad\.gradle\caches\transforms-4\accdb03b342522a75c4093f2c9ae7e61\transformed\fragment-1.6.2\res
+com.bts.app-biometric-1.1.0-44 C:\Users\cihad\.gradle\caches\transforms-4\b0ccb829eead8807870d38518382c244\transformed\biometric-1.1.0\res
+com.bts.app-lifecycle-livedata-2.7.0-45 C:\Users\cihad\.gradle\caches\transforms-4\b4ed966322f5012fb26156b57122b254\transformed\lifecycle-livedata-2.7.0\res
+com.bts.app-lifecycle-livedata-core-2.7.0-46 C:\Users\cihad\.gradle\caches\transforms-4\b86865191110acfa9b1fcf0785ba20d6\transformed\lifecycle-livedata-core-2.7.0\res
+com.bts.app-navigation-ui-2.7.6-47 C:\Users\cihad\.gradle\caches\transforms-4\bb361607f2e4a5190e6ef77683862157\transformed\navigation-ui-2.7.6\res
+com.bts.app-navigation-fragment-2.7.6-48 C:\Users\cihad\.gradle\caches\transforms-4\c07711efd3b8db572a06a7a6ba1b4c11\transformed\navigation-fragment-2.7.6\res
+com.bts.app-jetified-savedstate-1.2.1-49 C:\Users\cihad\.gradle\caches\transforms-4\cc23773ccf6819390fc2a374c22c16dc\transformed\jetified-savedstate-1.2.1\res
+com.bts.app-core-runtime-2.2.0-50 C:\Users\cihad\.gradle\caches\transforms-4\e0aec5a79d63f47324085b3772e5e158\transformed\core-runtime-2.2.0\res
+com.bts.app-jetified-lifecycle-process-2.7.0-51 C:\Users\cihad\.gradle\caches\transforms-4\e2092ad2a982e0b571f286e920ecc96c\transformed\jetified-lifecycle-process-2.7.0\res
+com.bts.app-core-1.12.0-52 C:\Users\cihad\.gradle\caches\transforms-4\e2bea00d23b7ec4232efa359e6e15a04\transformed\core-1.12.0\res
+com.bts.app-room-runtime-2.5.0-53 C:\Users\cihad\.gradle\caches\transforms-4\f096b6716628315259d845664c0c5009\transformed\room-runtime-2.5.0\res
+com.bts.app-jetified-lifecycle-livedata-core-ktx-2.7.0-54 C:\Users\cihad\.gradle\caches\transforms-4\f224e5504476c48412c30ebb81e8928e\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.bts.app-appcompat-1.6.1-55 C:\Users\cihad\.gradle\caches\transforms-4\f557c25b7aad5a59e1d8817050bd8a98\transformed\appcompat-1.6.1\res
+com.bts.app-jetified-activity-1.8.0-56 C:\Users\cihad\.gradle\caches\transforms-4\f75321f09b6f0c14e7416b12c2231880\transformed\jetified-activity-1.8.0\res
+com.bts.app-resValues-57 D:\BTS2 - Claude\android\app\build\generated\res\resValues\debug
+com.bts.app-packageDebugResources-58 D:\BTS2 - Claude\android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.bts.app-packageDebugResources-59 D:\BTS2 - Claude\android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.bts.app-debug-60 D:\BTS2 - Claude\android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.bts.app-debug-61 D:\BTS2 - Claude\android\app\src\debug\res
+com.bts.app-main-62 D:\BTS2 - Claude\android\app\src\main\res

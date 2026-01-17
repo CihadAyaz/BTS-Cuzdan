@@ -1,0 +1,167 @@
+{
+  "version": "1.0.0",
+  "baseUrl": "https://api.bts-wallet.com/v1",
+  "endpoints": {
+    "auth": {
+      "login": {
+        "method": "POST",
+        "path": "/auth/login",
+        "body": {
+          "email": "string",
+          "password": "string"
+        },
+        "response": {
+          "token": "string",
+          "refreshToken": "string",
+          "user": "User"
+        }
+      },
+      "register": {
+        "method": "POST",
+        "path": "/auth/register",
+        "body": {
+          "email": "string",
+          "password": "string",
+          "name": "string",
+          "surname": "string"
+        },
+        "response": {
+          "token": "string",
+          "user": "User"
+        }
+      },
+      "refresh": {
+        "method": "POST",
+        "path": "/auth/refresh",
+        "body": {
+          "refreshToken": "string"
+        },
+        "response": {
+          "token": "string"
+        }
+      },
+      "logout": {
+        "method": "POST",
+        "path": "/auth/logout",
+        "requiresAuth": true
+      }
+    },
+    "sync": {
+      "pull": {
+        "method": "GET",
+        "path": "/sync/pull",
+        "requiresAuth": true,
+        "query": {
+          "lastSync": "timestamp?"
+        },
+        "response": {
+          "incomes": "[Income]",
+          "debts": "[Debt]",
+          "creditCards": "[CreditCard]",
+          "payments": "[Payment]",
+          "transactions": "[Transaction]",
+          "recurring": "[RecurringTransaction]",
+          "lastSync": "timestamp"
+        }
+      },
+      "push": {
+        "method": "POST",
+        "path": "/sync/push",
+        "requiresAuth": true,
+        "body": {
+          "incomes": "[Income]",
+          "debts": "[Debt]",
+          "creditCards": "[CreditCard]",
+          "payments": "[Payment]",
+          "transactions": "[Transaction]",
+          "recurring": "[RecurringTransaction]"
+        },
+        "response": {
+          "success": "boolean",
+          "conflicts": "[ConflictItem]?"
+        }
+      }
+    },
+    "rates": {
+      "gold": {
+        "method": "GET",
+        "path": "/rates/gold",
+        "response": {
+          "prices": "[GoldPrice]",
+          "source": "string",
+          "updatedAt": "timestamp"
+        }
+      },
+      "currency": {
+        "method": "GET",
+        "path": "/rates/currency",
+        "response": {
+          "rates": "[CurrencyRate]",
+          "source": "string",
+          "updatedAt": "timestamp"
+        }
+      }
+    },
+    "user": {
+      "profile": {
+        "method": "GET",
+        "path": "/user/profile",
+        "requiresAuth": true,
+        "response": "User"
+      },
+      "update": {
+        "method": "PUT",
+        "path": "/user/profile",
+        "requiresAuth": true,
+        "body": {
+          "name": "string?",
+          "surname": "string?",
+          "salaryDay": "integer?"
+        },
+        "response": "User"
+      },
+      "delete": {
+        "method": "DELETE",
+        "path": "/user/account",
+        "requiresAuth": true
+      }
+    },
+    "backup": {
+      "create": {
+        "method": "POST",
+        "path": "/backup/create",
+        "requiresAuth": true,
+        "response": {
+          "backupId": "string",
+          "createdAt": "timestamp"
+        }
+      },
+      "restore": {
+        "method": "POST",
+        "path": "/backup/restore",
+        "requiresAuth": true,
+        "body": {
+          "backupId": "string"
+        }
+      },
+      "list": {
+        "method": "GET",
+        "path": "/backup/list",
+        "requiresAuth": true,
+        "response": {
+          "backups": "[BackupInfo]"
+        }
+      }
+    }
+  },
+  "errorCodes": {
+    "AUTH_INVALID_CREDENTIALS": 401,
+    "AUTH_TOKEN_EXPIRED": 401,
+    "AUTH_EMAIL_EXISTS": 409,
+    "SYNC_CONFLICT": 409,
+    "RATE_LIMIT_EXCEEDED": 429,
+    "SERVER_ERROR": 500
+  }
+}
+
+

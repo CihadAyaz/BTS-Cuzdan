@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Finans -->
+    <group android:id="@+id/group_finance" android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_category"
+            android:icon="@drawable/ic_nav_category"
+            android:title="Kategoriler" />
+        
+        <item
+            android:id="@+id/nav_budget"
+            android:icon="@drawable/ic_nav_budget"
+            android:title="Bütçe" />
+    </group>
+
+    <!-- Piyasalar -->
+    <group android:id="@+id/group_markets" android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_currency"
+            android:icon="@drawable/ic_nav_currency"
+            android:title="Döviz Kurları" />
+        
+        <item
+            android:id="@+id/nav_gold"
+            android:icon="@drawable/ic_nav_gold"
+            android:title="Altın Fiyatları" />
+    </group>
+
+    <!-- İşlemler -->
+    <group android:id="@+id/group_transactions" android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_paid"
+            android:icon="@drawable/ic_nav_paid"
+            android:title="Ödenenler" />
+        
+        <item
+            android:id="@+id/nav_recurring"
+            android:icon="@drawable/ic_nav_recurring"
+            android:title="Tekrarlayan İşlemler" />
+        
+        <item
+            android:id="@+id/nav_bills"
+            android:icon="@drawable/ic_nav_bills"
+            android:title="Faturalar" />
+    </group>
+
+    <!-- Araçlar -->
+    <group android:id="@+id/group_tools" android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_search"
+            android:icon="@drawable/ic_nav_search"
+            android:title="Arama" />
+        
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_nav_settings"
+            android:title="Ayarlar" />
+    </group>
+
+</menu>

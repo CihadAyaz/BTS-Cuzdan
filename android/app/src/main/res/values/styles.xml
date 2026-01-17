@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- COMMON STYLES - Tutarlı Bileşen Stilleri                 -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    
+    <!-- PIN Button (existing) -->
+    <style name="PINButton">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">@drawable/rounded_card</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- TEXT STYLES                                              -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    
+    <!-- Base TextStyle - required for child styles -->
+    <style name="TextStyle">
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    
+    <style name="TextStyle.DisplayLarge">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    
+    <style name="TextStyle.Title">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    
+    <style name="TextStyle.Subtitle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    
+    <style name="TextStyle.Body">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    
+    <style name="TextStyle.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    
+    <style name="TextStyle.Amount">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    
+    <style name="TextStyle.Amount.Large">
+        <item name="android:textSize">36sp</item>
+    </style>
+    
+    <style name="TextStyle.Amount.Income">
+        <item name="android:textColor">@color/income</item>
+    </style>
+    
+    <style name="TextStyle.Amount.Expense">
+        <item name="android:textColor">@color/expense</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- CARD STYLES                                              -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    
+    <style name="CardStyle">
+        <item name="android:background">@drawable/card_elevated</item>
+        <item name="android:padding">16dp</item>
+    </style>
+    
+    <style name="CardStyle.Primary">
+        <item name="android:background">@drawable/gradient_primary</item>
+        <item name="android:padding">20dp</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- QUICK ACTION STYLES                                      -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    
+    <style name="QuickAction">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    
+    <style name="QuickAction.Icon">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:padding">10dp</item>
+    </style>
+    
+    <style name="QuickAction.Label">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- DIVIDER STYLE                                            -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    
+    <style name="Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/divider</item>
+    </style>
+</resources>

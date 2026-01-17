@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Color Roles - DARK MODE -->
+    <!-- Blue Theme Dark Mode -->
+
+    <!-- Primary Colors -->
+    <color name="md_theme_primary">#93C5FD</color>
+    <color name="md_theme_onPrimary">#1C1B1F</color>
+    <color name="md_theme_primaryContainer">#1E3A8A</color>
+    <color name="md_theme_onPrimaryContainer">#BFDBFE</color>
+
+    <!-- Secondary Colors -->
+    <color name="md_theme_secondary">#7DD3FC</color>
+    <color name="md_theme_onSecondary">#2C2C2E</color>
+    <color name="md_theme_secondaryContainer">#075985</color>
+    <color name="md_theme_onSecondaryContainer">#BAE6FD</color>
+
+    <!-- Tertiary Colors -->
+    <color name="md_theme_tertiary">#C4B5FD</color>
+    <color name="md_theme_onTertiary">#2C2C2E</color>
+    <color name="md_theme_tertiaryContainer">#5B21B6</color>
+    <color name="md_theme_onTertiaryContainer">#E9D5FF</color>
+
+    <!-- Error Colors -->
+    <color name="md_theme_error">#FFB4AB</color>
+    <color name="md_theme_onError">#690005</color>
+    <color name="md_theme_errorContainer">#93000A</color>
+    <color name="md_theme_onErrorContainer">#FFDAD6</color>
+
+    <!-- Surface Colors -->
+    <color name="md_theme_surface">#121212</color>
+    <color name="md_theme_onSurface">#E6E1E5</color>
+    <color name="md_theme_surfaceVariant">#49454F</color>
+    <color name="md_theme_onSurfaceVariant">#CAC4D0</color>
+
+    <!-- Background Colors -->
+    <color name="md_theme_background">#0A0A0A</color>
+    <color name="md_theme_onBackground">#E6E1E5</color>
+
+    <!-- Outline -->
+    <color name="md_theme_outline">#938F99</color>
+    <color name="md_theme_outlineVariant">#3A3A3A</color>
+
+    <!-- Surface Containers -->
+    <color name="md_theme_surfaceContainerLowest">#0A0A0A</color>
+    <color name="md_theme_surfaceContainerLow">#121212</color>
+    <color name="md_theme_surfaceContainer">#1E1E1E</color>
+    <color name="md_theme_surfaceContainerHigh">#2A2A2A</color>
+    <color name="md_theme_surfaceContainerHighest">#353535</color>
+
+    <!-- Inverse Colors -->
+    <color name="md_theme_inverseSurface">#E6E1E5</color>
+    <color name="md_theme_inverseOnSurface">#1C1B1F</color>
+    <color name="md_theme_inversePrimary">#2563EB</color>
+
+    <!-- Scrim -->
+    <color name="md_theme_scrim">#000000</color>
+
+    <!-- Success/Warning/Info (Custom) -->
+    <color name="md_theme_success">#6EE7B7</color>
+    <color name="md_theme_onSuccess">#064E3B</color>
+    <color name="md_theme_successContainer">#065F46</color>
+    <color name="md_theme_onSuccessContainer">#D1FAE5</color>
+
+    <color name="md_theme_warning">#FCD34D</color>
+    <color name="md_theme_onWarning">#78350F</color>
+    <color name="md_theme_warningContainer">#92400E</color>
+    <color name="md_theme_onWarningContainer">#FEF3C7</color>
+
+    <color name="md_theme_info">#93C5FD</color>
+    <color name="md_theme_onInfo">#1E3A8A</color>
+    <color name="md_theme_infoContainer">#1E40AF</color>
+    <color name="md_theme_onInfoContainer">#DBEAFE</color>
+</resources>

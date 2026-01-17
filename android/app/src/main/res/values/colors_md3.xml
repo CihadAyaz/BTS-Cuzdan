@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Color Roles -->
+    <!-- Default: Blue Theme (matches existing primary color) -->
+
+    <!-- Primary Colors -->
+    <color name="md_theme_primary">#2563EB</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#EFF6FF</color>
+    <color name="md_theme_onPrimaryContainer">#1E3A8A</color>
+
+    <!-- Secondary Colors -->
+    <color name="md_theme_secondary">#0EA5E9</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#E0F2FE</color>
+    <color name="md_theme_onSecondaryContainer">#075985</color>
+
+    <!-- Tertiary Colors -->
+    <color name="md_theme_tertiary">#8B5CF6</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#F3E8FF</color>
+    <color name="md_theme_onTertiaryContainer">#5B21B6</color>
+
+    <!-- Error Colors -->
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_onErrorContainer">#410002</color>
+
+    <!-- Surface Colors -->
+    <color name="md_theme_surface">#FEFBFF</color>
+    <color name="md_theme_onSurface">#1C1B1F</color>
+    <color name="md_theme_surfaceVariant">#E7E0EC</color>
+    <color name="md_theme_onSurfaceVariant">#49454F</color>
+
+    <!-- Background Colors -->
+    <color name="md_theme_background">#FEFBFF</color>
+    <color name="md_theme_onBackground">#1C1B1F</color>
+
+    <!-- Outline -->
+    <color name="md_theme_outline">#79747E</color>
+    <color name="md_theme_outlineVariant">#CAC4D0</color>
+
+    <!-- Surface Containers -->
+    <color name="md_theme_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_theme_surfaceContainerLow">#F7F2FA</color>
+    <color name="md_theme_surfaceContainer">#F3EDF7</color>
+    <color name="md_theme_surfaceContainerHigh">#ECE6F0</color>
+    <color name="md_theme_surfaceContainerHighest">#E6E0E9</color>
+
+    <!-- Inverse Colors -->
+    <color name="md_theme_inverseSurface">#313033</color>
+    <color name="md_theme_inverseOnSurface">#F4EFF4</color>
+    <color name="md_theme_inversePrimary">#93C5FD</color>
+
+    <!-- Scrim -->
+    <color name="md_theme_scrim">#000000</color>
+
+    <!-- Success/Warning/Info (Custom, not in MD3 spec but useful) -->
+    <color name="md_theme_success">#10B981</color>
+    <color name="md_theme_onSuccess">#FFFFFF</color>
+    <color name="md_theme_successContainer">#ECFDF5</color>
+    <color name="md_theme_onSuccessContainer">#064E3B</color>
+
+    <color name="md_theme_warning">#F59E0B</color>
+    <color name="md_theme_onWarning">#FFFFFF</color>
+    <color name="md_theme_warningContainer">#FFFBEB</color>
+    <color name="md_theme_onWarningContainer">#78350F</color>
+
+    <color name="md_theme_info">#3B82F6</color>
+    <color name="md_theme_onInfo">#FFFFFF</color>
+    <color name="md_theme_infoContainer">#DBEAFE</color>
+    <color name="md_theme_onInfoContainer">#1E3A8A</color>
+</resources>

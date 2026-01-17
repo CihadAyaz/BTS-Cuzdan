@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">@color/md_theme_tertiary</color>
+    <color name="accent_light">@color/md_theme_tertiaryContainer</color>
+    <color name="action_card">#3B82F6</color>
+    <color name="action_card_bg">#EFF6FF</color>
+    <color name="action_debt">#F59E0B</color>
+    <color name="action_debt_bg">#FFFBEB</color>
+    <color name="action_expense">#EF4444</color>
+    <color name="action_expense_bg">#FEF2F2</color>
+    <color name="action_income">#10B981</color>
+    <color name="action_income_bg">#ECFDF5</color>
+    <color name="background">@color/md_theme_background</color>
+    <color name="blue_card">#3B82F6</color>
+    <color name="card_background">@color/md_theme_surfaceContainerHigh</color>
+    <color name="card_border">@color/md_theme_outlineVariant</color>
+    <color name="card_shadow">@color/md_theme_scrim</color>
+    <color name="divider">@color/md_theme_outlineVariant</color>
+    <color name="error">#EF4444</color>
+    <color name="error_dark">#DC2626</color>
+    <color name="error_light">#FEE2E2</color>
+    <color name="expense">#EF4444</color>
+    <color name="expense_background">#FEF2F2</color>
+    <color name="gradient_end">@color/md_theme_tertiary</color>
+    <color name="gradient_start">@color/md_theme_primary</color>
+    <color name="green_card">#10B981</color>
+    <color name="income">#10B981</color>
+    <color name="income_background">#ECFDF5</color>
+    <color name="info">#3B82F6</color>
+    <color name="info_light">#DBEAFE</color>
+    <color name="md_theme_background">#FEFBFF</color>
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_info">#3B82F6</color>
+    <color name="md_theme_infoContainer">#DBEAFE</color>
+    <color name="md_theme_inverseOnSurface">#F4EFF4</color>
+    <color name="md_theme_inversePrimary">#93C5FD</color>
+    <color name="md_theme_inverseSurface">#313033</color>
+    <color name="md_theme_onBackground">#1C1B1F</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_onErrorContainer">#410002</color>
+    <color name="md_theme_onInfo">#FFFFFF</color>
+    <color name="md_theme_onInfoContainer">#1E3A8A</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_onPrimaryContainer">#1E3A8A</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_onSecondaryContainer">#075985</color>
+    <color name="md_theme_onSuccess">#FFFFFF</color>
+    <color name="md_theme_onSuccessContainer">#064E3B</color>
+    <color name="md_theme_onSurface">#1C1B1F</color>
+    <color name="md_theme_onSurfaceVariant">#49454F</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_onTertiaryContainer">#5B21B6</color>
+    <color name="md_theme_onWarning">#FFFFFF</color>
+    <color name="md_theme_onWarningContainer">#78350F</color>
+    <color name="md_theme_outline">#79747E</color>
+    <color name="md_theme_outlineVariant">#CAC4D0</color>
+    <color name="md_theme_primary">#2563EB</color>
+    <color name="md_theme_primaryContainer">#EFF6FF</color>
+    <color name="md_theme_scrim">#000000</color>
+    <color name="md_theme_secondary">#0EA5E9</color>
+    <color name="md_theme_secondaryContainer">#E0F2FE</color>
+    <color name="md_theme_success">#10B981</color>
+    <color name="md_theme_successContainer">#ECFDF5</color>
+    <color name="md_theme_surface">#FEFBFF</color>
+    <color name="md_theme_surfaceContainer">#F3EDF7</color>
+    <color name="md_theme_surfaceContainerHigh">#ECE6F0</color>
+    <color name="md_theme_surfaceContainerHighest">#E6E0E9</color>
+    <color name="md_theme_surfaceContainerLow">#F7F2FA</color>
+    <color name="md_theme_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_theme_surfaceVariant">#E7E0EC</color>
+    <color name="md_theme_tertiary">#8B5CF6</color>
+    <color name="md_theme_tertiaryContainer">#F3E8FF</color>
+    <color name="md_theme_warning">#F59E0B</color>
+    <color name="md_theme_warningContainer">#FFFBEB</color>
+    <color name="orange_card">#F59E0B</color>
+    <color name="primary">@color/md_theme_primary</color>
+    <color name="primary_dark">@color/md_theme_primary</color>
+    <color name="primary_light">@color/md_theme_primaryContainer</color>
+    <color name="primary_surface">@color/md_theme_primaryContainer</color>
+    <color name="purple_card">#8B5CF6</color>
+    <color name="ripple">@color/md_theme_primary</color>
+    <color name="secondary">@color/md_theme_secondary</color>
+    <color name="secondary_dark">@color/md_theme_secondaryContainer</color>
+    <color name="success">#10B981</color>
+    <color name="success_dark">#059669</color>
+    <color name="success_light">#D1FAE5</color>
+    <color name="surface">@color/md_theme_surface</color>
+    <color name="surface_variant">@color/md_theme_surfaceVariant</color>
+    <color name="text_hint">@color/md_theme_outline</color>
+    <color name="text_on_primary">@color/md_theme_onPrimary</color>
+    <color name="text_primary">@color/md_theme_onSurface</color>
+    <color name="text_secondary">@color/md_theme_onSurfaceVariant</color>
+    <color name="warning">#F59E0B</color>
+    <color name="warning_dark">#D97706</color>
+    <color name="warning_light">#FEF3C7</color>
+    <dimen name="app_bar_elevation">4dp</dimen>
+    <dimen name="app_bar_height">56dp</dimen>
+    <dimen name="avatar_lg">64dp</dimen>
+    <dimen name="avatar_md">48dp</dimen>
+    <dimen name="avatar_sm">32dp</dimen>
+    <dimen name="avatar_xl">96dp</dimen>
+    <dimen name="bottom_nav_height">56dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="button_min_width">88dp</dimen>
+    <dimen name="card_max_height">200dp</dimen>
+    <dimen name="card_min_height">64dp</dimen>
+    <dimen name="corner_radius_full">999dp</dimen>
+    <dimen name="corner_radius_lg">16dp</dimen>
+    <dimen name="corner_radius_md">12dp</dimen>
+    <dimen name="corner_radius_none">0dp</dimen>
+    <dimen name="corner_radius_sm">8dp</dimen>
+    <dimen name="corner_radius_xl">20dp</dimen>
+    <dimen name="corner_radius_xs">4dp</dimen>
+    <dimen name="corner_radius_xxl">24dp</dimen>
+    <dimen name="divider_thickness">1dp</dimen>
+    <dimen name="elevation_lg">8dp</dimen>
+    <dimen name="elevation_md">4dp</dimen>
+    <dimen name="elevation_none">0dp</dimen>
+    <dimen name="elevation_sm">2dp</dimen>
+    <dimen name="elevation_xl">12dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="fab_size_extended_height">48dp</dimen>
+    <dimen name="fab_size_mini">40dp</dimen>
+    <dimen name="fab_size_normal">56dp</dimen>
+    <dimen name="icon_size_lg">32dp</dimen>
+    <dimen name="icon_size_md">24dp</dimen>
+    <dimen name="icon_size_sm">16dp</dimen>
+    <dimen name="icon_size_xl">48dp</dimen>
+    <dimen name="icon_size_xxl">64dp</dimen>
+    <dimen name="list_item_height_single">56dp</dimen>
+    <dimen name="list_item_height_three_line">88dp</dimen>
+    <dimen name="list_item_height_two_line">72dp</dimen>
+    <dimen name="space_lg">16dp</dimen>
+    <dimen name="space_md">12dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_xl">20dp</dimen>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_xxl">24dp</dimen>
+    <dimen name="space_xxs">2dp</dimen>
+    <dimen name="space_xxxl">32dp</dimen>
+    <dimen name="space_xxxxl">48dp</dimen>
+    <dimen name="text_field_height">56dp</dimen>
+    <dimen name="touch_target_lg">64dp</dimen>
+    <dimen name="touch_target_md">56dp</dimen>
+    <dimen name="touch_target_min">48dp</dimen>
+    <string name="aciklama">Açıklama</string>
+    <string name="app_name">Cüzdan - Gelir Gider Takip</string>
+    <string name="ayarlar">Ayarlar</string>
+    <string name="aylik_gelir">Aylık Gelir</string>
+    <string name="borc_ekle">Borç Ekle</string>
+    <string name="bu_ay_odemeler">Bu Ay Ödemeler</string>
+    <string name="diger_borclar">Diğer Borçlar</string>
+    <string name="error_fetching_prices">Fiyatlar alınamadı. Yenileyin.</string>
+    <string name="gelir">Gelir</string>
+    <string name="gelir_ekle">Gelir Ekle</string>
+    <string name="gider">Gider</string>
+    <string name="gram22_price_format">22 Ayar Bilezik: ₺%,.2f</string>
+    <string name="gram24_price_format">24 Ayar Gram Altın: ₺%,.2f</string>
+    <string name="hizli_islemler">Hızlı İşlemler</string>
+    <string name="invalid_input">Lütfen geçerli bir gram miktarı girin.</string>
+    <string name="iptal">İptal</string>
+    <string name="kalan">Kalan</string>
+    <string name="kaydet">Kaydet</string>
+    <string name="kredi_karti_ekle">Kredi Kartı Ekle</string>
+    <string name="kredi_kartlari">Kredi Kartları</string>
+    <string name="loading_prices">Fiyatlar yükleniyor...</string>
+    <string name="prices_updated">Fiyatlar güncellendi.</string>
+    <string name="raporlar">Raporlar</string>
+    <string name="rate_not_ready">Fiyatlar hazır değil.</string>
+    <string name="toplam_bakiye">Toplam Bakiye</string>
+    <string name="tutar">Tutar (₺)</string>
+    <style name="AppTheme" parent="Theme.Material3.Light.NoActionBar">
+        
+
+        
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_onPrimaryContainer</item>
+
+        
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_onSecondaryContainer</item>
+
+        
+        <item name="colorTertiary">@color/md_theme_tertiary</item>
+        <item name="colorOnTertiary">@color/md_theme_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/md_theme_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/md_theme_onTertiaryContainer</item>
+
+        
+        <item name="colorError">@color/md_theme_error</item>
+        <item name="colorOnError">@color/md_theme_onError</item>
+        <item name="colorErrorContainer">@color/md_theme_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/md_theme_onErrorContainer</item>
+
+        
+        <item name="colorSurface">@color/md_theme_surface</item>
+        <item name="colorOnSurface">@color/md_theme_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_onSurfaceVariant</item>
+
+        
+        <item name="android:colorBackground">@color/md_theme_background</item>
+        <item name="colorOnBackground">@color/md_theme_onBackground</item>
+
+        
+        <item name="colorOutline">@color/md_theme_outline</item>
+        <item name="colorOutlineVariant">@color/md_theme_outlineVariant</item>
+
+        
+        <item name="colorSurfaceContainerLowest">@color/md_theme_surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/md_theme_surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/md_theme_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/md_theme_surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/md_theme_surfaceContainerHighest</item>
+
+        
+        <item name="colorPrimaryInverse">@color/md_theme_inversePrimary</item>
+        <item name="colorSurfaceInverse">@color/md_theme_inverseSurface</item>
+        <item name="colorOnSurfaceInverse">@color/md_theme_inverseOnSurface</item>
+
+        
+        <item name="android:statusBarColor">@color/md_theme_primary</item>
+        <item name="android:navigationBarColor">@color/md_theme_surface</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.App.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.App.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.App.LargeComponent</item>
+    </style>
+    <style name="AppTheme.Blue" parent="AppTheme">
+        <item name="colorPrimary">#2563EB</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#EFF6FF</item>
+        <item name="colorOnPrimaryContainer">#1E3A8A</item>
+
+        <item name="colorSecondary">#0EA5E9</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#E0F2FE</item>
+        <item name="colorOnSecondaryContainer">#075985</item>
+
+        <item name="colorTertiary">#8B5CF6</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#F3E8FF</item>
+        <item name="colorOnTertiaryContainer">#5B21B6</item>
+    </style>
+    <style name="AppTheme.Green" parent="AppTheme">
+        <item name="colorPrimary">#10B981</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#ECFDF5</item>
+        <item name="colorOnPrimaryContainer">#064E3B</item>
+
+        <item name="colorSecondary">#14B8A6</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#CCFBF1</item>
+        <item name="colorOnSecondaryContainer">#134E4A</item>
+
+        <item name="colorTertiary">#22C55E</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#DCFCE7</item>
+        <item name="colorOnTertiaryContainer">#14532D</item>
+    </style>
+    <style name="AppTheme.Orange" parent="AppTheme">
+        <item name="colorPrimary">#F59E0B</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFFBEB</item>
+        <item name="colorOnPrimaryContainer">#92400E</item>
+
+        <item name="colorSecondary">#FB923C</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FFEDD5</item>
+        <item name="colorOnSecondaryContainer">#9A3412</item>
+
+        <item name="colorTertiary">#F97316</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FFEDD5</item>
+        <item name="colorOnTertiaryContainer">#7C2D12</item>
+    </style>
+    <style name="AppTheme.Purple" parent="AppTheme">
+        <item name="colorPrimary">#8B5CF6</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#F3E8FF</item>
+        <item name="colorOnPrimaryContainer">#5B21B6</item>
+
+        <item name="colorSecondary">#A855F7</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FAE8FF</item>
+        <item name="colorOnSecondaryContainer">#6B21A8</item>
+
+        <item name="colorTertiary">#C026D3</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FCE7F3</item>
+        <item name="colorOnTertiaryContainer">#86198F</item>
+    </style>
+    <style name="AppTheme.Red" parent="AppTheme">
+        <item name="colorPrimary">#EF4444</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FEE2E2</item>
+        <item name="colorOnPrimaryContainer">#7F1D1D</item>
+
+        <item name="colorSecondary">#F43F5E</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FFE4E6</item>
+        <item name="colorOnSecondaryContainer">#881337</item>
+
+        <item name="colorTertiary">#EC4899</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FCE7F3</item>
+        <item name="colorOnTertiaryContainer">#831843</item>
+    </style>
+    <style name="CardStyle">
+        <item name="android:background">@drawable/card_elevated</item>
+        <item name="android:padding">16dp</item>
+    </style>
+    <style name="CardStyle.Primary">
+        <item name="android:background">@drawable/gradient_primary</item>
+        <item name="android:padding">20dp</item>
+    </style>
+    <style name="DialogTheme" parent="Theme.Material3.Light.Dialog.Alert">
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorTertiary">@color/md_theme_tertiary</item>
+        <item name="android:windowBackground">@color/md_theme_surface</item>
+        <item name="dialogCornerRadius">@dimen/corner_radius_lg</item>
+    </style>
+    <style name="Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/divider</item>
+    </style>
+    <style name="NumberPickerTheme">
+        <item name="colorControlNormal">@color/md_theme_primary</item>
+    </style>
+    <style name="PINButton">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">@drawable/rounded_card</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="QuickAction">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="QuickAction.Icon">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:padding">10dp</item>
+    </style>
+    <style name="QuickAction.Label">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="ShapeAppearance.App.LargeComponent" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="ShapeAppearance.App.MediumComponent" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="ShapeAppearance.App.SmallComponent" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+    <style name="SplashTheme" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@color/md_theme_primary</item>
+        <item name="android:navigationBarColor">@color/md_theme_primary</item>
+    </style>
+    <style name="TextStyle">
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="TextStyle.Amount">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="TextStyle.Amount.Expense">
+        <item name="android:textColor">@color/expense</item>
+    </style>
+    <style name="TextStyle.Amount.Income">
+        <item name="android:textColor">@color/income</item>
+    </style>
+    <style name="TextStyle.Amount.Large">
+        <item name="android:textSize">36sp</item>
+    </style>
+    <style name="TextStyle.Body">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="TextStyle.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="TextStyle.DisplayLarge">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="TextStyle.Subtitle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="TextStyle.Title">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+</resources>

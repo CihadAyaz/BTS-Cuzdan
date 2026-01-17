@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- MODERN COLOR PALETTE - Sade ve Profesyonel              -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    
+    <!-- Primary Colors - MD3 Reference -->
+    <color name="primary">@color/md_theme_primary</color>
+    <color name="primary_dark">@color/md_theme_primary</color>
+    <color name="primary_light">@color/md_theme_primaryContainer</color>
+    <color name="primary_surface">@color/md_theme_primaryContainer</color>
+
+    <!-- Secondary Colors - MD3 Reference -->
+    <color name="secondary">@color/md_theme_secondary</color>
+    <color name="secondary_dark">@color/md_theme_secondaryContainer</color>
+
+    <!-- Accent Colors - MD3 Reference -->
+    <color name="accent">@color/md_theme_tertiary</color>
+    <color name="accent_light">@color/md_theme_tertiaryContainer</color>
+    
+    <!-- Background Colors - MD3 Reference -->
+    <color name="background">@color/md_theme_background</color>
+    <color name="surface">@color/md_theme_surface</color>
+    <color name="surface_variant">@color/md_theme_surfaceVariant</color>
+
+    <!-- Text Colors - MD3 Reference -->
+    <color name="text_primary">@color/md_theme_onSurface</color>
+    <color name="text_secondary">@color/md_theme_onSurfaceVariant</color>
+    <color name="text_hint">@color/md_theme_outline</color>
+    <color name="text_on_primary">@color/md_theme_onPrimary</color>
+    
+    <!-- Status Colors - Durum Renkleri -->
+    <color name="success">#10B981</color>
+    <color name="success_light">#D1FAE5</color>
+    <color name="success_dark">#059669</color>
+    
+    <color name="error">#EF4444</color>
+    <color name="error_light">#FEE2E2</color>
+    <color name="error_dark">#DC2626</color>
+    
+    <color name="warning">#F59E0B</color>
+    <color name="warning_light">#FEF3C7</color>
+    <color name="warning_dark">#D97706</color>
+    
+    <color name="info">#3B82F6</color>
+    <color name="info_light">#DBEAFE</color>
+    
+    <!-- Income/Expense - Gelir/Gider -->
+    <color name="income">#10B981</color>
+    <color name="income_background">#ECFDF5</color>
+    <color name="expense">#EF4444</color>
+    <color name="expense_background">#FEF2F2</color>
+    
+    <!-- Card Colors - MD3 Reference -->
+    <color name="card_background">@color/md_theme_surfaceContainerHigh</color>
+    <color name="card_border">@color/md_theme_outlineVariant</color>
+    <color name="card_shadow">@color/md_theme_scrim</color>
+    
+    <!-- Gradient Colors - MD3 Reference -->
+    <color name="gradient_start">@color/md_theme_primary</color>
+    <color name="gradient_end">@color/md_theme_tertiary</color>
+    
+    <!-- Quick Action Colors - Hızlı İşlem Butonları -->
+    <color name="action_income">#10B981</color>
+    <color name="action_income_bg">#ECFDF5</color>
+    <color name="action_expense">#EF4444</color>
+    <color name="action_expense_bg">#FEF2F2</color>
+    <color name="action_debt">#F59E0B</color>
+    <color name="action_debt_bg">#FFFBEB</color>
+    <color name="action_card">#3B82F6</color>
+    <color name="action_card_bg">#EFF6FF</color>
+    
+    <!-- Legacy colors for backwards compatibility -->
+    <color name="blue_card">#3B82F6</color>
+    <color name="orange_card">#F59E0B</color>
+    <color name="purple_card">#8B5CF6</color>
+    <color name="green_card">#10B981</color>
+    
+    <!-- Divider - MD3 Reference -->
+    <color name="divider">@color/md_theme_outlineVariant</color>
+
+    <!-- Ripple - MD3 Reference (with alpha) -->
+    <color name="ripple">@color/md_theme_primary</color>
+</resources>

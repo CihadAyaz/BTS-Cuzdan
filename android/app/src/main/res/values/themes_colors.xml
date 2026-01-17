@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- BLUE THEME (Default)                                     -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <style name="AppTheme.Blue" parent="AppTheme">
+        <item name="colorPrimary">#2563EB</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#EFF6FF</item>
+        <item name="colorOnPrimaryContainer">#1E3A8A</item>
+
+        <item name="colorSecondary">#0EA5E9</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#E0F2FE</item>
+        <item name="colorOnSecondaryContainer">#075985</item>
+
+        <item name="colorTertiary">#8B5CF6</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#F3E8FF</item>
+        <item name="colorOnTertiaryContainer">#5B21B6</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- GREEN THEME                                              -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <style name="AppTheme.Green" parent="AppTheme">
+        <item name="colorPrimary">#10B981</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#ECFDF5</item>
+        <item name="colorOnPrimaryContainer">#064E3B</item>
+
+        <item name="colorSecondary">#14B8A6</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#CCFBF1</item>
+        <item name="colorOnSecondaryContainer">#134E4A</item>
+
+        <item name="colorTertiary">#22C55E</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#DCFCE7</item>
+        <item name="colorOnTertiaryContainer">#14532D</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- PURPLE THEME                                             -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <style name="AppTheme.Purple" parent="AppTheme">
+        <item name="colorPrimary">#8B5CF6</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#F3E8FF</item>
+        <item name="colorOnPrimaryContainer">#5B21B6</item>
+
+        <item name="colorSecondary">#A855F7</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FAE8FF</item>
+        <item name="colorOnSecondaryContainer">#6B21A8</item>
+
+        <item name="colorTertiary">#C026D3</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FCE7F3</item>
+        <item name="colorOnTertiaryContainer">#86198F</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- ORANGE THEME                                             -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <style name="AppTheme.Orange" parent="AppTheme">
+        <item name="colorPrimary">#F59E0B</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFFBEB</item>
+        <item name="colorOnPrimaryContainer">#92400E</item>
+
+        <item name="colorSecondary">#FB923C</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FFEDD5</item>
+        <item name="colorOnSecondaryContainer">#9A3412</item>
+
+        <item name="colorTertiary">#F97316</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FFEDD5</item>
+        <item name="colorOnTertiaryContainer">#7C2D12</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- RED THEME                                                -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <style name="AppTheme.Red" parent="AppTheme">
+        <item name="colorPrimary">#EF4444</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FEE2E2</item>
+        <item name="colorOnPrimaryContainer">#7F1D1D</item>
+
+        <item name="colorSecondary">#F43F5E</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FFE4E6</item>
+        <item name="colorOnSecondaryContainer">#881337</item>
+
+        <item name="colorTertiary">#EC4899</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FCE7F3</item>
+        <item name="colorOnTertiaryContainer">#831843</item>
+    </style>
+</resources>

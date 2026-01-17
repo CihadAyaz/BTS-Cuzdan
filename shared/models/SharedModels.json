@@ -1,0 +1,129 @@
+{
+  "version": "1.0.0",
+  "models": {
+    "User": {
+      "id": "string",
+      "email": "string",
+      "name": "string",
+      "surname": "string",
+      "salaryDay": "integer",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    },
+    "Income": {
+      "id": "string",
+      "userId": "string",
+      "amount": "double",
+      "type": "enum:SALARY,SIDE_INCOME,CURRENCY,GOLD",
+      "description": "string",
+      "currencyType": "string?",
+      "currencyAmount": "double?",
+      "currencyRate": "double?",
+      "goldType": "string?",
+      "goldAmount": "double?",
+      "goldRate": "double?",
+      "date": "timestamp",
+      "isReceived": "boolean",
+      "postponedToMonth": "integer?",
+      "postponedToYear": "integer?",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    },
+    "Debt": {
+      "id": "string",
+      "userId": "string",
+      "name": "string",
+      "type": "enum:PERSONAL,CORPORATE,CURRENCY_DEBT,GOLD_DEBT",
+      "totalAmount": "double",
+      "remainingAmount": "double",
+      "installments": "integer",
+      "paidInstallments": "integer",
+      "monthlyPayment": "double",
+      "paymentDay": "integer",
+      "description": "string?",
+      "currencyType": "string?",
+      "currencyAmount": "double?",
+      "remainingCurrencyAmount": "double?",
+      "goldType": "string?",
+      "goldAmount": "double?",
+      "remainingGoldAmount": "double?",
+      "isPaid": "boolean",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    },
+    "CreditCard": {
+      "id": "string",
+      "userId": "string",
+      "name": "string",
+      "bank": "string",
+      "totalDebt": "double",
+      "remainingDebt": "double",
+      "installments": "integer",
+      "paidInstallments": "integer",
+      "monthlyPayment": "double",
+      "statementDay": "integer",
+      "dueDay": "integer",
+      "isPaid": "boolean",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    },
+    "Payment": {
+      "id": "string",
+      "userId": "string",
+      "itemId": "string",
+      "itemType": "enum:DEBT,CREDIT_CARD,RECURRING",
+      "amount": "double",
+      "currencyAmount": "double?",
+      "goldAmount": "double?",
+      "note": "string?",
+      "date": "timestamp",
+      "createdAt": "timestamp"
+    },
+    "Transaction": {
+      "id": "string",
+      "userId": "string",
+      "type": "enum:INCOME,EXPENSE",
+      "amount": "double",
+      "category": "string",
+      "description": "string?",
+      "date": "timestamp",
+      "createdAt": "timestamp"
+    },
+    "RecurringTransaction": {
+      "id": "string",
+      "userId": "string",
+      "name": "string",
+      "type": "enum:INCOME,EXPENSE",
+      "amount": "double",
+      "frequency": "enum:DAILY,WEEKLY,MONTHLY,YEARLY",
+      "dayOfMonth": "integer?",
+      "isActive": "boolean",
+      "nextExecution": "timestamp",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    },
+    "GoldPrice": {
+      "type": "enum:GRAM_24,GRAM_22,GRAM_14,QUARTER,HALF,FULL,REPUBLIC,SILVER_GRAM",
+      "buyPrice": "double",
+      "sellPrice": "double",
+      "lastUpdated": "timestamp"
+    },
+    "CurrencyRate": {
+      "code": "string",
+      "name": "string",
+      "buyRate": "double",
+      "sellRate": "double",
+      "lastUpdated": "timestamp"
+    }
+  },
+  "enums": {
+    "IncomeType": ["SALARY", "SIDE_INCOME", "CURRENCY", "GOLD"],
+    "DebtType": ["PERSONAL", "CORPORATE", "CURRENCY_DEBT", "GOLD_DEBT"],
+    "TransactionType": ["INCOME", "EXPENSE"],
+    "Frequency": ["DAILY", "WEEKLY", "MONTHLY", "YEARLY"],
+    "GoldType": ["GRAM_24", "GRAM_22", "GRAM_14", "GRAM", "QUARTER", "HALF", "FULL", "REPUBLIC", "SILVER_GRAM"],
+    "CurrencyType": ["USD", "EUR", "GBP"]
+  }
+}
+
+

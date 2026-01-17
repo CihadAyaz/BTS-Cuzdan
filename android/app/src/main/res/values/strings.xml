@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cüzdan - Gelir Gider Takip</string>
+    <string name="toplam_bakiye">Toplam Bakiye</string>
+    <string name="gelir">Gelir</string>
+    <string name="gider">Gider</string>
+    <string name="kalan">Kalan</string>
+    <string name="kredi_kartlari">Kredi Kartları</string>
+    <string name="diger_borclar">Diğer Borçlar</string>
+    <string name="bu_ay_odemeler">Bu Ay Ödemeler</string>
+    <string name="hizli_islemler">Hızlı İşlemler</string>
+    <string name="gelir_ekle">Gelir Ekle</string>
+    <string name="borc_ekle">Borç Ekle</string>
+    <string name="kredi_karti_ekle">Kredi Kartı Ekle</string>
+    <string name="raporlar">Raporlar</string>
+    <string name="ayarlar">Ayarlar</string>
+    <string name="aylik_gelir">Aylık Gelir</string>
+    <string name="tutar">Tutar (₺)</string>
+    <string name="aciklama">Açıklama</string>
+    <string name="kaydet">Kaydet</string>
+    <string name="iptal">İptal</string>
+    <string name="invalid_input">Lütfen geçerli bir gram miktarı girin.</string>
+    <string name="rate_not_ready">Fiyatlar hazır değil.</string>
+    <string name="loading_prices">Fiyatlar yükleniyor...</string>
+    <string name="error_fetching_prices">Fiyatlar alınamadı. Yenileyin.</string>
+    <string name="prices_updated">Fiyatlar güncellendi.</string>
+    <string name="gram24_price_format">24 Ayar Gram Altın: ₺%,.2f</string>
+    <string name="gram22_price_format">22 Ayar Bilezik: ₺%,.2f</string>
+</resources>
+

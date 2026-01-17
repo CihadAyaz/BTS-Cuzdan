@@ -1,0 +1,234 @@
+[
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_currency.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_currency.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_reactivate.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_reactivate.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_onboarding_salary_day.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_onboarding_salary_day.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_report_entry.xml",
+        "source": "com.bts.app-main-63:/layout/item_report_entry.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_home.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_installment.xml",
+        "source": "com.bts.app-main-63:/layout/item_installment.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_bill.xml",
+        "source": "com.bts.app-main-63:/layout/item_bill.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_onboarding_user_info.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_onboarding_user_info.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_add_debt.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_add_debt.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_paid.xml",
+        "source": "com.bts.app-main-63:/layout/item_paid.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_reports.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_reports.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_search.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_add_credit_card.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_add_credit_card.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_pending_debt.xml",
+        "source": "com.bts.app-main-63:/layout/item_pending_debt.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_date_range.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_date_range.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_category.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_category.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/activity_main.xml",
+        "source": "com.bts.app-main-63:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_onboarding_complete.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_onboarding_complete.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/view_empty_state.xml",
+        "source": "com.bts.app-main-63:/layout/view_empty_state.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_paid.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_paid.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_bill.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_bill.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_add_income.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_add_income.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_credit_card.xml",
+        "source": "com.bts.app-main-63:/layout/item_credit_card.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_gold.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_gold.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_currency_gold_payment.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_currency_gold_payment.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_add_transaction.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_add_transaction.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/activity_pin.xml",
+        "source": "com.bts.app-main-63:/layout/activity_pin.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_debt_new.xml",
+        "source": "com.bts.app-main-63:/layout/item_debt_new.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_debt.xml",
+        "source": "com.bts.app-main-63:/layout/item_debt.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_gold.xml",
+        "source": "com.bts.app-main-63:/layout/item_gold.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_budget.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_budget.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_currency.xml",
+        "source": "com.bts.app-main-63:/layout/item_currency.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_payment.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_payment.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_category_transaction.xml",
+        "source": "com.bts.app-main-63:/layout/item_category_transaction.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_income_expense_details.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_income_expense_details.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_bills.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_bills.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_category_details.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_category_details.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_settings.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_budget.xml",
+        "source": "com.bts.app-main-63:/layout/item_budget.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/widget_bts.xml",
+        "source": "com.bts.app-main-63:/layout/widget_bts.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_detail_view.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_detail_view.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_theme_picker.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_theme_picker.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_edit_card.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_edit_card.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_onboarding_features.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_onboarding_features.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_add_budget.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_add_budget.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_postpone.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_postpone.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_amount_range.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_amount_range.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_credit_card_new.xml",
+        "source": "com.bts.app-main-63:/layout/item_credit_card_new.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_category.xml",
+        "source": "com.bts.app-main-63:/layout/item_category.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_recurring.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_recurring.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/activity_onboarding.xml",
+        "source": "com.bts.app-main-63:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_recurring.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_recurring.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_loading.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_loading.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/nav_header.xml",
+        "source": "com.bts.app-main-63:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/dialog_installment_details.xml",
+        "source": "com.bts.app-main-63:/layout/dialog_installment_details.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/fragment_add.xml",
+        "source": "com.bts.app-main-63:/layout/fragment_add.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_recurring.xml",
+        "source": "com.bts.app-main-63:/layout/item_recurring.xml"
+    },
+    {
+        "merged": "com.bts.app-mergeDebugResources-60:/layout/item_income_expense.xml",
+        "source": "com.bts.app-main-63:/layout/item_income_expense.xml"
+    }
+]

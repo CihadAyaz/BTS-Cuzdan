@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_nav_home"
+        android:title="Ana Sayfa" />
+    <item
+        android:id="@+id/navigation_category"
+        android:icon="@drawable/ic_nav_category"
+        android:title="Kategoriler" />
+    <item
+        android:id="@+id/navigation_add"
+        android:icon="@drawable/ic_nav_add"
+        android:title="Ekle" />
+    <item
+        android:id="@+id/navigation_reports"
+        android:icon="@drawable/ic_nav_report"
+        android:title="Rapor" />
+    <item
+        android:id="@+id/navigation_settings"
+        android:icon="@drawable/ic_nav_settings"
+        android:title="Ayarlar" />
+</menu>

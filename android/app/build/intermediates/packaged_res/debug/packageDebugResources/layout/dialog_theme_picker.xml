@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Renk Teması Seç"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="20dp" />
+
+    <RadioGroup
+        android:id="@+id/radio_group_themes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Blue Theme -->
+        <RadioButton
+            android:id="@+id/radio_theme_blue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔵  Mavi (Varsayılan)"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:paddingVertical="12dp" />
+
+        <!-- Green Theme -->
+        <RadioButton
+            android:id="@+id/radio_theme_green"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🟢  Yeşil"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:paddingVertical="12dp" />
+
+        <!-- Purple Theme -->
+        <RadioButton
+            android:id="@+id/radio_theme_purple"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🟣  Mor"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:paddingVertical="12dp" />
+
+        <!-- Orange Theme -->
+        <RadioButton
+            android:id="@+id/radio_theme_orange"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🟠  Turuncu"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:paddingVertical="12dp" />
+
+        <!-- Red Theme -->
+        <RadioButton
+            android:id="@+id/radio_theme_red"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔴  Kırmızı"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:paddingVertical="12dp" />
+
+    </RadioGroup>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:id="@+id/btn_cancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="İptal"
+            android:textSize="14sp"
+            style="@style/Widget.MaterialComponents.Button.TextButton" />
+
+        <Button
+            android:id="@+id/btn_apply"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Uygula"
+            android:textSize="14sp"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+</LinearLayout>
